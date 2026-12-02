@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "ffw_sg2_preflight",
+      "passed": true
+    },
+    {
+      "name": "k1_rev2_preflight",
+      "passed": true
+    },
+    {
+      "name": "onnx_io_shape_390_to_23",
+      "passed": true
+    },
+    {
+      "name": "onnx_rl_zero_push_stand",
+      "passed": true,
+      "peak_tilt_deg": 6.01
+    }
+  ]
+}

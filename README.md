@@ -11,7 +11,7 @@ ROBOTIS 공식 오픈소스 휴머노이드 MuJoCo 모델(`AI Worker FFW-SG2`, `
 |---|---|---|---|
 | **Lab 01** | **ROBOTIS AI Worker (`FFW-SG2`)** | 편심 무게중심(Off-Center CoM) 양팔 협조 이송 + T0–T4 Paired CRN 건틀릿 + 5축 갭 민감도 스윕 | **완료** |
 | **Lab 02** | **ROBOTIS AI SAPIENS (`K1 rev2`)** | 이족 휴머노이드 Push-Recovery 생존 영역(Viability Map) + 0–24 ms 구동기 지연 절벽 + DYNAMIXEL-Q 열부하($\int \tau^2 dt$) | **완료** |
-| **Lab 03** | **AI Worker + AI SAPIENS 통합** | MuJoCo 접촉 솔버(`cone`/`impratio`/`noslip`)·구동기 지연·관성/마찰 오차 Cross-Platform SysID 민감도 연구 | 예정 |
+| **Lab 03** | **AI Worker + AI SAPIENS 통합** | 8축 Cross-Platform Physics Fidelity/SysID Tornado 민감도 + 공식 ROBOTIS K1 `policy.onnx` RL vs DCM 모델 기반 제어기 비교 | **완료** |
 
 ---
 
@@ -70,6 +70,46 @@ ROBOTIS 공식 오픈소스 휴머노이드 MuJoCo 모델(`AI Worker FFW-SG2`, `
 
 ---
 
+## Lab 03: Cross-Platform Physics Fidelity / SysID 민감도 & 공식 ONNX RL vs 모델 기반 제어기 비교
+
+**"같은 ROBOTIS 휴머노이드 모델(`AI Worker FFW-SG2`, `AI SAPIENS K1 rev2`)에서 어떤 Sim-to-Real 물리/솔버 갭이 제어기·RL 정책을 가장 먼저 무너뜨리는가?"**
+
+### 1. Cross-Platform 8축 SysID Tornado 민감도 (`FFW-SG2` + `K1 rev2`, 6 Paired CRN Eps/Case)
+
+접촉 솔버 4축(`cone`, `impratio`, `noslip_iterations`, `timestep`)과 물리 갭 4축(구동기 지연 `0–30 ms`, 마찰 `0.4–1.2x`, 질량/관성 `±15%`, 강성/감쇠 드리프트 `0.7–1.2x`)을 동일 기준에서 스윕한 결과([results/lab03/cross_platform_sysid.json](results/lab03/cross_platform_sysid.json)):
+
+| 순위 | 축 (카테고리) | FFW-SG2 생존률 변화 (최악 조건) | K1 rev2 생존률 변화 (최악 조건) | 통합 영향도 |
+|---:|---|---|---|---:|
+| **1** | **Solver Cone** (`elliptic` → `pyramidal`) `[SOLVER]` | **6/6 (100.0%) → 3/6 (50.0%)** (`ΔRoll +13.1°`) | **4/6 (66.7%) → 1/6 (16.7%)** (`ΔTilt +7.7°`) | **0.527** |
+| **2** | **Mass / Inertia Error** (`±15%`) `[PHYSICAL]` | 6/6 (100.0%) → 5/6 (83.3%) (`mass=+15%`) | 4/6 (66.7%) → 0/6 (0.0%) (`mass=-15%`, `ΔTilt +13.9°`) | **0.348** |
+| **3** | **Actuator Kp/Kd Drift** (`0.7–1.2x`) `[PHYSICAL]` | 6/6 (100.0%) → 5/6 (83.3%) (`gain=0.7x`) | 4/6 (66.7%) → 0/6 (0.0%) (`gain=1.2x`, `ΔTilt +13.7°`) | **0.341** |
+| **4** | **Actuator Latency** (`0–30 ms`) `[PHYSICAL]` | 6/6 (100.0%) → 6/6 (100.0%) (`delay=30ms`) | 4/6 (66.7%) → 0/6 (0.0%) (`delay=30ms`, `ΔTilt +28.4°`) | **0.335** |
+| **5** | **Integrator Timestep** (`2 ms` → `4 ms`) `[SOLVER]` | 6/6 (100.0%) → 6/6 (100.0%) (`dt=4ms`) | 4/6 (66.7%) → 0/6 (0.0%) (`dt=4ms`, `ΔTilt +7.2°`) | **0.259** |
+| **6** | **Contact Friction Scale** (`0.4–1.2x`) `[PHYSICAL]` | 6/6 (100.0%) → 6/6 (100.0%) (`0.4x`) | 4/6 (66.7%) → 3/6 (50.0%) (`0.4x`/`1.2x`) | **0.058** |
+| 7 | Solver `impratio` (`1, 5, 10`) `[SOLVER]` | 6/6 (100.0%) → 6/6 (100.0%) | 4/6 (66.7%) → 4/6 (66.7%) | 0.000 |
+| 8 | Solver `noslip_iterations` (`0` vs `3`) `[SOLVER]` | 6/6 (100.0%) → 6/6 (100.0%) | 4/6 (66.7%) → 4/6 (66.7%) | 0.000 |
+
+![Lab 03 Cross-Platform Tornado Sensitivity](results/lab03/cross_platform_tornado.png)
+
+### 2. 공식 ROBOTIS K1 `policy.onnx` RL vs 모델 기반 `v1_dcm_balance` (30 Paired CRN)
+
+공식 `third_party/ai_sapiens/ai_sapiens_sim2real/assets/k1/locomotion/velocity/walk_default/exported/policy.onnx`를 `sim2real.yaml` 및 C++ `ObservationManager`/`ActionPipeline` 스펙과 1:1 일치시켜(`obs=[1, 390]`, `actions=[1, 23]`, 비특권 관측만 사용) 6×5 격자(`J ∈ {6, 10, 14, 18, 22, 28} N·s` × 바닥·발바닥 동시 마찰 `μ ∈ {0.15, 0.25, 0.40, 0.65, 0.90}`)에서 비교했다([results/lab03/rl_vs_model_comparison.json](results/lab03/rl_vs_model_comparison.json)).
+
+| Controller | 생존률 (`k/N`, %) | 실패 분류 (`fall_pelvis_drop` / `fall_tilt`) | 공통 생존 9쌍 평균 열부하 $\int\tau^2 dt$ | Exact McNemar 판정 | Safety Regression |
+|---|---:|---|---:|---|---|
+| `v1_dcm_balance` (비보행 DCM) | **9/30 (30.0%)** | `ok`: 9, `fall_pelvis_drop`: 21 | `27,624.8 N²·m²·s` | Baseline | — |
+| `rl_walk_onnx` (공식 ONNX RL) | **27/30 (90.0%)** | `ok`: 27, `fall_pelvis_drop`: 3 (모두 `μ=0.15`) | **`1,862.8 N²·m²·s` (14.8배 절감)** | **`BETTER`** (`n01=18, n10=0, p=3.81e-06`) | `false` |
+
+- **제어 아키텍처별 지연 절벽 (`J = 10 N·s, μ = 0.65`)**:
+  - **중앙 토크 버스 지연 (`tau` 지연)**: `v1_dcm_balance`는 `4 ms`에서, `rl_walk_onnx`는 `8 ms`에서 붕괴(저감쇠 PD 발진으로 열부하 `2,417 → 29,419` 12배 폭증).
+  - **로컬 온보드 PD 위치 명령 지연 (`q_target` 지연, 실물 DYNAMIXEL-Q 구조)**: `rl_walk_onnx`는 **`80 ms`**까지 안정 복구하며 **`100 ms`**에서 비로소 붕괴.
+
+![Lab 03 K1 ONNX RL vs DCM Viability and Latency](results/lab03/rl_vs_model_viability_latency.png)
+
+- Before/After 비교 영상 (`J = 18 N·s, μ = 0.65`, `v1_dcm_balance` 전도 vs `rl_walk_onnx` 보행 스텝 복구): [results/lab03/comparison_k1_dcm_vs_rl_onnx.mp4](results/lab03/comparison_k1_dcm_vs_rl_onnx.mp4) (스냅샷: [results/lab03/video_frame_preview.png](results/lab03/video_frame_preview.png))
+
+---
+
 ## 빠른 재현 (Quickstart)
 
 ```bash
@@ -79,7 +119,7 @@ uv sync --python 3.12 --extra dev
 # 2. 공식 ROBOTIS MuJoCo 에셋 내려받기 (third_party/)
 uv run python scripts/fetch_robotis_assets.py
 
-# 3. 전체 단위·통합 테스트 실행 (Lab 01 + Lab 02, 7 passed)
+# 3. 전체 단위·통합 테스트 실행 (Lab 01 + Lab 02 + Lab 03, 14 passed)
 uv run pytest -v
 
 # 4. Lab 01 전체 벤치마크 (AI Worker FFW-SG2)
@@ -87,6 +127,9 @@ uv run sim2real-lab01 --episodes-per-tier 6 --seed 42 --demo-episode 0 --output-
 
 # 5. Lab 02 전체 벤치마크 (AI SAPIENS K1 rev2)
 uv run sim2real-lab02 --seed 42 --output-dir results/lab02
+
+# 6. Lab 03 전체 벤치마크 (Cross-Platform SysID + K1 ONNX RL vs DCM)
+MUJOCO_GL=egl uv run sim2real-lab03 --episodes-per-case 6 --seed 42 --output-dir results/lab03
 ```
 
 ---

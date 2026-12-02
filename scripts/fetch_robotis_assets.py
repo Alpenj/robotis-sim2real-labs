@@ -20,7 +20,10 @@ def main() -> int:
         if target.exists():
             sys.stdout.write(f"[skip] {name} already exists at {target}\n")
             continue
-        cmd = ["git", "-c", "http.sslBackend=openssl", "clone", "--depth", "1", url, str(target)]
+        cmd = ["git"]
+        if sys.platform == "win32":
+            cmd += ["-c", "http.sslBackend=openssl"]
+        cmd += ["clone", "--depth", "1", url, str(target)]
         sys.stdout.write(f"[clone] {url} -> {target}\n")
         subprocess.run(cmd, check=True)
     return 0

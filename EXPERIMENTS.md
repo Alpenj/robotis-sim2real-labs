@@ -75,3 +75,51 @@
 >   1. **구동기 지연 절벽**: 0–4 ms에서는 피치 6–7°로 안정 복구하지만, **24 ms 지연**에서 위상 지연으로 피치가 41.1°까지 급등하며 붕괴
 >   2. **DYNAMIXEL-Q 열부하($\int \tau^2 dt$) 편중**: 비보행 발목 전략 복구 시 열부하가 `ankle_pitch`와 `knee`에 집중됨을 정량 확인
 > - **검증 범위**: 현재 검증 범위는 MuJoCo 강체 시뮬레이션(생존 영역·구동기 지연·열부하 프록시 분석)까지이며 실물 전이 검증은 미수행 상태입니다. 실물 투입 전 제어 지연 한계와 구동기 부하 병목을 먼저 수치화하는 데 초점을 맞췄습니다.
+
+---
+
+## Lab 03 — Cross-Platform Physics Fidelity / SysID & 공식 ROBOTIS K1 ONNX RL vs 모델 기반 제어기 비교
+
+### 1. 실행 환경 및 에셋 검증
+- **하드웨어**: Intel Core Ultra 9 185H (16C/22T), 30 GiB RAM, NVIDIA GeForce RTX 4070 Laptop GPU (8 GB VRAM, CUDA 13.2), Ubuntu 24.04.5 LTS, Python 3.12.3, `uv 0.13.9`, `mujoco 4.1.0`, `onnxruntime 1.32.0`.
+- **공식 ONNX 정책 스펙 1:1 정합**: `third_party/ai_sapiens/ai_sapiens_sim2real/assets/k1/locomotion/velocity/walk_default/params/sim2real.yaml`과 C++ 소스(`observation_manager.cpp`, `observations.cpp`, `action_pipeline.cpp`, `shared_control_data.hpp`)를 직접 대조해 다음 규격을 추측 없이 구현했다.
+  - 입력 `obs` (`[1, 390]`): `use_gym_history=false` (term-major, 각 항 oldest→newest 5프레임) — `base_ang_vel` (`×0.2`), `projected_gravity` (`q.conjugate() * [0, 0, -1]`), `velocity_commands` (`[0,0,0]`), `joint_pos_rel`, `joint_vel_rel` (`×0.05`), `last_action`.
+  - 출력 `actions` (`[1, 23]`): `q_target = raw_action * 0.25 + default_position`, `step_dt = 0.02 s` (50 Hz) + 250 Hz 로컬 PD 서보.
+
+### 2. 핵심 디버깅 & Sim-to-Real 함정 발견 이력
+
+#### Finding 1 — MuJoCo `max(geom1, geom2)` 마찰 결합 함정 발견 및 수정
+- **증상**: 초기 K1 마찰 스윕에서 `floor` geom의 마찰을 `0.20`까지 낮춰도 `tilt`와 열부하가 `μ = 0.65`와 소수점까지 완전히 동일하게 나오는 현상 발견.
+- **원인**: MuJoCo는 두 geom의 `priority`가 모두 `0`일 때 접촉 마찰을 **`max(geom1.friction, geom2.friction)`**으로 계산한다. `k1_rev2`의 양 발바닥 충돌 geom(`left/right_ankle_roll_link_collision_0`) 마찰이 `1.0`으로 고정되어 있어 `floor`만 `0.20`으로 낮춰도 유효 마찰이 `1.0`으로 마스킹되었다.
+- **수정**: Lab 03에서는 `apply_k1_true_friction()`으로 `floor`와 양 발바닥 충돌 geom을 동시에 스케일링해 실제 저마찰 슬립(`μ = 0.15`에서 ONNX RL도 3/6 전도)을 정확히 재현했다. (기존 Lab 02 코드와 결과는 하위 호환을 위해 유지.)
+
+#### Finding 2 — 토크 버스 지연 vs 로컬 온보드 PD 위치 명령 지연의 극적 차이
+- **관측 (`J = 10 N·s, μ = 0.65`)**:
+  - `rl_walk_onnx`의 PD 출력 **토크(`tau`) 자체에 버스 지연**을 주입하면 저감쇠 게인(`kp=100–200, kd=2–5`)이 위상 지연과 공진해 불과 **`8 ms`**에서 붕괴하며 열부하가 `2,417 → 29,419 N²·m²·s`로 **12.2배 폭증**했다.
+  - 반면 실제 ROBOTIS DYNAMIXEL-Q 배포 구조처럼 상위 50 Hz RL 정책의 **위치 목표(`q_target`)에만 통신 지연**을 두고 로컬 온보드 PD 서보가 즉각 반응하도록 분리하면 **`80 ms`** 지연까지 안정 복구하고 **`100 ms`**에서야 붕괴했다.
+- **시사점**: 상위 판단(50 Hz RL 정책)과 빠른 로컬 실행기(온보드 PD 서보)의 시간 척도 분리가 Sim-to-Real 지연 내성을 10배 이상 확장함을 정량 입증했다.
+
+#### Finding 3 — Cross-Platform 8축 SysID에서 접촉 솔버 콘(`cone`)이 공통 1위 지배 요인
+- `FFW-SG2`와 `K1 rev2` 두 플랫폼 모두에서 단일 요인 중 생존률을 동시에 `-50%p` 떨어뜨린 것은 **`cone=elliptic → pyramidal`** (`impact=0.527`: FFW `6/6 → 3/6`, K1 `4/6 → 1/6`)이었다.
+- 물리 갭 중에서는 **질량/관성 오차(`±15%`, `0.348`)**, **구동기 Kp/Kd 드리프트(`0.7–1.2x`, `0.341`)**, **구동기 지연(`0–30 ms`, `0.335`)** 순으로 지배적이었다.
+
+### 3. 정량 요약 & 실패 분류표 (K1 ONNX RL vs DCM, 30 Paired CRN)
+- `v1_dcm_balance`: **9/30 (30.0%)** — `ok: 9`, `fall_pelvis_drop: 21` (비보행 발목 전략 한계 `10 N·s`)
+- `rl_walk_onnx`: **27/30 (90.0%)** — `ok: 27`, `fall_pelvis_drop: 3` (모두 `μ = 0.15` 빙판 수준 마찰에서만 실패)
+- **통계 판정**: `n01 = 18, n10 = 0`, 단측 Exact McNemar `p = 3.81e-06 < 0.025`, `safety_regression = false` → **`BETTER`**
+- **열부하 절감**: 공통 생존 9쌍 평균 $\int \tau^2 dt$가 `27,624.8 → 1,862.8 N²·m²·s` (**14.8배 절감**). `J = 10 N·s, μ = 0.65`에서는 `64,258 → 2,417` (**26.6배 절감**).
+
+### 4. LinkedIn 공유용 요약 초안 (Lab 03)
+
+> ROBOTIS 오픈소스 휴머노이드 Sim-to-Real 연구 시리즈 세 번째 실험(**Lab 03**)으로, **AI Worker (`FFW-SG2`) + AI SAPIENS (`K1 rev2`) 통합 8축 SysID 민감도 분석**과 **공식 ROBOTIS `policy.onnx` RL 정책 vs 모델 기반 DCM 제어기** 비교를 완료했습니다.
+>
+> **1. 두 휴머노이드에서 가장 먼저 제어기를 무너뜨리는 갭은 무엇인가? (8축 Cross-Platform Tornado)**
+> - 접촉 솔버 4축(`cone`, `impratio`, `noslip`, `timestep`)과 물리 갭 4축(지연 `0–30 ms`, 마찰 `0.4–1.2x`, 질량/관성 `±15%`, Kp/Kd 드리프트 `0.7–1.2x`)을 Paired CRN으로 스윕한 결과, **MuJoCo 접촉 솔버 콘(`elliptic` → `pyramidal`)**이 두 플랫폼 생존률을 동시에 `-50%p` 떨어뜨린 1위 지배 요인이었습니다(FFW `6/6→3/6`, K1 `4/6→1/6`).
+> - 물리 갭 중에서는 질량/관성 오차(`±15%`), 구동기 게인 드리프트(`0.7–1.2x`), 구동기 지연(`0–30 ms`) 순으로 민감도가 높았습니다.
+>
+> **2. 공식 ROBOTIS K1 `walk_default` ONNX RL 정책 vs 모델 기반 DCM 제어기 (30쌍 Paired CRN)**
+> - `sim2real.yaml`과 C++ `ObservationManager` 소스를 1:1 대조해 비특권 관측(`390-dim`, 5프레임 히스토리)으로 추론한 결과, `6–28 N·s` × `μ = 0.15–0.90` 격자에서 **DCM 9/30 (30.0%) vs ONNX RL 27/30 (90.0%)** (`Exact McNemar p = 3.81e-06`, 안전 회귀 0건).
+> - 동적 보행 스텝으로 운동량을 소산하는 ONNX RL은 공통 생존 조건에서 DYNAMIXEL-Q 열부하($\int \tau^2 dt$)를 **평균 14.8배(`27,625 → 1,863`)** 낮췄습니다.
+> - **제어 아키텍처 발견**: RL 출력 토크 버스에 지연을 넣으면 `8 ms`에서 붕괴하지만, 실물 DYNAMIXEL-Q처럼 로컬 온보드 PD 서보 앞단(`q_target`)에만 통신 지연을 두면 **`80 ms`**까지 안정 복구했습니다. 상위 정책과 로컬 서보의 시간 척도 분리가 실전 지연 내성의 핵심임을 수치로 확인했습니다.
+>
+> **검증 범위**: 현재 검증 범위는 MuJoCo 시뮬레이션까지이며 실물 전이 검증은 미수행 상태입니다. 실물 투입 전 시뮬레이터 단계에서 솔버·지연·물리 갭을 먼저 수치화하는 데 초점을 맞췄습니다.

@@ -12,6 +12,8 @@ dependencies = [
     "imageio>=2.34.0",
     "imageio-ffmpeg>=0.5.1",
     "Pillow>=10.4.0",
+    "onnxruntime>=1.32.0",
+    "pyyaml>=6.0.4",
 ]
 
 [project.optional-dependencies]
@@ -23,13 +25,14 @@ dev = [
 [project.scripts]
 sim2real-lab01 = "lab01_ai_worker.cli:main"
 sim2real-lab02 = "lab02_ai_sapiens.cli:main"
+sim2real-lab03 = "lab03_sim2real_sysid.cli:main"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/sim2real_core", "src/lab01_ai_worker", "src/lab02_ai_sapiens"]
+packages = ["src/sim2real_core", "src/lab01_ai_worker", "src/lab02_ai_sapiens", "src/lab03_sim2real_sysid"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

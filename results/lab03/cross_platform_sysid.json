@@ -1,0 +1,665 @@
+{
+  "episodes_per_case": 6,
+  "master_seed": 42,
+  "ffw_controller": "v1_load_balanced",
+  "k1_controller": "v1_dcm_balance",
+  "ffw_cases": [
+    {
+      "platform": "ffw_sg2",
+      "axis": "baseline",
+      "category": "solver",
+      "label": "baseline",
+      "is_baseline": true,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.6,
+      "primary_metric_max": 1.96,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "solver_cone",
+      "category": "solver",
+      "label": "cone=pyramidal",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 3,
+      "success_rate": 0.5,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 14.69,
+      "primary_metric_max": 22.4,
+      "failure_modes": {
+        "excessive_roll_tilt": 3,
+        "ok": 3
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "solver_impratio",
+      "category": "solver",
+      "label": "impratio=1",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.53,
+      "primary_metric_max": 1.8,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "solver_impratio",
+      "category": "solver",
+      "label": "impratio=10",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.61,
+      "primary_metric_max": 1.96,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "solver_noslip",
+      "category": "solver",
+      "label": "noslip=0",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.39,
+      "primary_metric_max": 1.7,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "solver_timestep",
+      "category": "solver",
+      "label": "dt=4ms",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.58,
+      "primary_metric_max": 1.93,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "control_delay_ms",
+      "category": "physical",
+      "label": "delay=10ms",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.59,
+      "primary_metric_max": 1.98,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "control_delay_ms",
+      "category": "physical",
+      "label": "delay=20ms",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.59,
+      "primary_metric_max": 1.89,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "control_delay_ms",
+      "category": "physical",
+      "label": "delay=30ms",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.6,
+      "primary_metric_max": 1.97,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "friction_scale",
+      "category": "physical",
+      "label": "friction=0.4x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.6,
+      "primary_metric_max": 1.96,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "friction_scale",
+      "category": "physical",
+      "label": "friction=0.7x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.6,
+      "primary_metric_max": 1.96,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "friction_scale",
+      "category": "physical",
+      "label": "friction=1.2x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.6,
+      "primary_metric_max": 1.98,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "mass_inertia_scale",
+      "category": "physical",
+      "label": "mass=-15%",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.8,
+      "primary_metric_max": 2.01,
+      "failure_modes": {
+        "ok": 6
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "mass_inertia_scale",
+      "category": "physical",
+      "label": "mass=+15%",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 5,
+      "success_rate": 0.8333,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 2.1,
+      "primary_metric_max": 5.75,
+      "failure_modes": {
+        "ok": 5,
+        "insufficient_lift_hold": 1
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "actuator_gain_scale",
+      "category": "physical",
+      "label": "gain=0.7x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 5,
+      "success_rate": 0.8333,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.42,
+      "primary_metric_max": 2.97,
+      "failure_modes": {
+        "ok": 5,
+        "insufficient_lift_hold": 1
+      }
+    },
+    {
+      "platform": "ffw_sg2",
+      "axis": "actuator_gain_scale",
+      "category": "physical",
+      "label": "gain=1.2x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 6,
+      "success_rate": 1.0,
+      "primary_metric_name": "max_lifted_roll_deg",
+      "primary_metric_mean": 1.58,
+      "primary_metric_max": 1.87,
+      "failure_modes": {
+        "ok": 6
+      }
+    }
+  ],
+  "k1_cases": [
+    {
+      "platform": "k1_rev2",
+      "axis": "baseline",
+      "category": "solver",
+      "label": "baseline",
+      "is_baseline": true,
+      "total_episodes": 6,
+      "successes": 4,
+      "success_rate": 0.6667,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 19.11,
+      "primary_metric_max": 34.86,
+      "failure_modes": {
+        "ok": 4,
+        "fall_pelvis_drop": 2
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "solver_cone",
+      "category": "solver",
+      "label": "cone=pyramidal",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 1,
+      "success_rate": 0.1667,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 26.8,
+      "primary_metric_max": 35.71,
+      "failure_modes": {
+        "fall_pelvis_drop": 5,
+        "ok": 1
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "solver_impratio",
+      "category": "solver",
+      "label": "impratio=1",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 5,
+      "success_rate": 0.8333,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 10.07,
+      "primary_metric_max": 30.38,
+      "failure_modes": {
+        "ok": 5,
+        "fall_pelvis_drop": 1
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "solver_impratio",
+      "category": "solver",
+      "label": "impratio=10",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 4,
+      "success_rate": 0.6667,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 14.22,
+      "primary_metric_max": 30.74,
+      "failure_modes": {
+        "ok": 4,
+        "fall_pelvis_drop": 2
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "solver_noslip",
+      "category": "solver",
+      "label": "noslip=0",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 4,
+      "success_rate": 0.6667,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 13.91,
+      "primary_metric_max": 34.03,
+      "failure_modes": {
+        "ok": 4,
+        "fall_pelvis_drop": 2
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "solver_timestep",
+      "category": "solver",
+      "label": "dt=4ms",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 0,
+      "success_rate": 0.0,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 26.34,
+      "primary_metric_max": 30.79,
+      "failure_modes": {
+        "fall_pelvis_drop": 6
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "control_delay_ms",
+      "category": "physical",
+      "label": "delay=10ms",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 0,
+      "success_rate": 0.0,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 41.21,
+      "primary_metric_max": 41.22,
+      "failure_modes": {
+        "fall_pelvis_drop": 6
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "control_delay_ms",
+      "category": "physical",
+      "label": "delay=20ms",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 0,
+      "success_rate": 0.0,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 42.86,
+      "primary_metric_max": 42.86,
+      "failure_modes": {
+        "fall_tilt_exceeded": 6
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "control_delay_ms",
+      "category": "physical",
+      "label": "delay=30ms",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 0,
+      "success_rate": 0.0,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 47.48,
+      "primary_metric_max": 47.48,
+      "failure_modes": {
+        "fall_tilt_exceeded": 6
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "friction_scale",
+      "category": "physical",
+      "label": "friction=0.4x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 3,
+      "success_rate": 0.5,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 14.33,
+      "primary_metric_max": 28.05,
+      "failure_modes": {
+        "fall_pelvis_drop": 3,
+        "ok": 3
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "friction_scale",
+      "category": "physical",
+      "label": "friction=0.7x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 5,
+      "success_rate": 0.8333,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 9.42,
+      "primary_metric_max": 23.45,
+      "failure_modes": {
+        "ok": 5,
+        "fall_pelvis_drop": 1
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "friction_scale",
+      "category": "physical",
+      "label": "friction=1.2x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 3,
+      "success_rate": 0.5,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 17.02,
+      "primary_metric_max": 34.14,
+      "failure_modes": {
+        "fall_pelvis_drop": 3,
+        "ok": 3
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "mass_inertia_scale",
+      "category": "physical",
+      "label": "mass=-15%",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 0,
+      "success_rate": 0.0,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 33.06,
+      "primary_metric_max": 35.66,
+      "failure_modes": {
+        "fall_pelvis_drop": 6
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "mass_inertia_scale",
+      "category": "physical",
+      "label": "mass=+15%",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 4,
+      "success_rate": 0.6667,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 11.16,
+      "primary_metric_max": 28.09,
+      "failure_modes": {
+        "ok": 4,
+        "fall_pelvis_drop": 2
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "actuator_gain_scale",
+      "category": "physical",
+      "label": "gain=0.7x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 5,
+      "success_rate": 0.8333,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 6.67,
+      "primary_metric_max": 26.17,
+      "failure_modes": {
+        "ok": 5,
+        "fall_pelvis_drop": 1
+      }
+    },
+    {
+      "platform": "k1_rev2",
+      "axis": "actuator_gain_scale",
+      "category": "physical",
+      "label": "gain=1.2x",
+      "is_baseline": false,
+      "total_episodes": 6,
+      "successes": 0,
+      "success_rate": 0.0,
+      "primary_metric_name": "peak_tilt_deg",
+      "primary_metric_mean": 32.84,
+      "primary_metric_max": 34.63,
+      "failure_modes": {
+        "fall_pelvis_drop": 6
+      }
+    }
+  ],
+  "tornado_ranking": [
+    {
+      "axis": "solver_cone",
+      "display_name": "Solver Cone (elliptic vs pyramidal)",
+      "category": "solver",
+      "ffw_baseline_sr": 1.0,
+      "ffw_worst_sr": 0.5,
+      "ffw_delta_sr": 0.5,
+      "ffw_worst_label": "cone=pyramidal",
+      "ffw_metric_delta": 13.09,
+      "k1_baseline_sr": 0.6667,
+      "k1_worst_sr": 0.1667,
+      "k1_delta_sr": 0.5,
+      "k1_worst_label": "cone=pyramidal",
+      "k1_metric_delta": 7.69,
+      "combined_impact_score": 0.5275
+    },
+    {
+      "axis": "mass_inertia_scale",
+      "display_name": "Mass / Inertia Error (+/-15%)",
+      "category": "physical",
+      "ffw_baseline_sr": 1.0,
+      "ffw_worst_sr": 0.8333,
+      "ffw_delta_sr": 0.1667,
+      "ffw_worst_label": "mass=+15%",
+      "ffw_metric_delta": 0.5,
+      "k1_baseline_sr": 0.6667,
+      "k1_worst_sr": 0.0,
+      "k1_delta_sr": 0.6667,
+      "k1_worst_label": "mass=-15%",
+      "k1_metric_delta": 13.95,
+      "combined_impact_score": 0.3478
+    },
+    {
+      "axis": "actuator_gain_scale",
+      "display_name": "Actuator Kp/Kd Drift (0.7-1.2x)",
+      "category": "physical",
+      "ffw_baseline_sr": 1.0,
+      "ffw_worst_sr": 0.8333,
+      "ffw_delta_sr": 0.1667,
+      "ffw_worst_label": "gain=0.7x",
+      "ffw_metric_delta": 0.0,
+      "k1_baseline_sr": 0.6667,
+      "k1_worst_sr": 0.0,
+      "k1_delta_sr": 0.6667,
+      "k1_worst_label": "gain=1.2x",
+      "k1_metric_delta": 13.73,
+      "combined_impact_score": 0.3407
+    },
+    {
+      "axis": "control_delay_ms",
+      "display_name": "Actuator Latency (0-30 ms)",
+      "category": "physical",
+      "ffw_baseline_sr": 1.0,
+      "ffw_worst_sr": 1.0,
+      "ffw_delta_sr": 0.0,
+      "ffw_worst_label": "delay=30ms",
+      "ffw_metric_delta": 0.0,
+      "k1_baseline_sr": 0.6667,
+      "k1_worst_sr": 0.0,
+      "k1_delta_sr": 0.6667,
+      "k1_worst_label": "delay=30ms",
+      "k1_metric_delta": 28.37,
+      "combined_impact_score": 0.3347
+    },
+    {
+      "axis": "solver_timestep",
+      "display_name": "Integrator Timestep (2 ms vs 4 ms)",
+      "category": "solver",
+      "ffw_baseline_sr": 1.0,
+      "ffw_worst_sr": 1.0,
+      "ffw_delta_sr": 0.0,
+      "ffw_worst_label": "dt=4ms",
+      "ffw_metric_delta": 0.0,
+      "k1_baseline_sr": 0.6667,
+      "k1_worst_sr": 0.0,
+      "k1_delta_sr": 0.6667,
+      "k1_worst_label": "dt=4ms",
+      "k1_metric_delta": 7.23,
+      "combined_impact_score": 0.2592
+    },
+    {
+      "axis": "friction_scale",
+      "display_name": "Contact Friction Scale (0.4-1.2x)",
+      "category": "physical",
+      "ffw_baseline_sr": 1.0,
+      "ffw_worst_sr": 1.0,
+      "ffw_delta_sr": 0.0,
+      "ffw_worst_label": "friction=0.4x",
+      "ffw_metric_delta": 0.0,
+      "k1_baseline_sr": 0.6667,
+      "k1_worst_sr": 0.5,
+      "k1_delta_sr": 0.1667,
+      "k1_worst_label": "friction=1.2x",
+      "k1_metric_delta": 0.0,
+      "combined_impact_score": 0.0583
+    },
+    {
+      "axis": "solver_impratio",
+      "display_name": "Solver impratio (1, 5, 10)",
+      "category": "solver",
+      "ffw_baseline_sr": 1.0,
+      "ffw_worst_sr": 1.0,
+      "ffw_delta_sr": 0.0,
+      "ffw_worst_label": "impratio=10",
+      "ffw_metric_delta": 0.01,
+      "k1_baseline_sr": 0.6667,
+      "k1_worst_sr": 0.6667,
+      "k1_delta_sr": 0.0,
+      "k1_worst_label": "impratio=10",
+      "k1_metric_delta": 0.0,
+      "combined_impact_score": 0.0001
+    },
+    {
+      "axis": "solver_noslip",
+      "display_name": "Solver noslip_iterations (0 vs 3)",
+      "category": "solver",
+      "ffw_baseline_sr": 1.0,
+      "ffw_worst_sr": 1.0,
+      "ffw_delta_sr": 0.0,
+      "ffw_worst_label": "noslip=0",
+      "ffw_metric_delta": 0.0,
+      "k1_baseline_sr": 0.6667,
+      "k1_worst_sr": 0.6667,
+      "k1_delta_sr": 0.0,
+      "k1_worst_label": "noslip=0",
+      "k1_metric_delta": 0.0,
+      "combined_impact_score": 0.0
+    }
+  ]
+}
