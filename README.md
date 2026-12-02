@@ -61,6 +61,7 @@ ROBOTIS 공식 오픈소스 휴머노이드 MuJoCo 모델(`AI Worker FFW-SG2`, `
 
 - **지연 절벽 (`J = 10 N·s, μ = 0.65`)**: `v1_dcm_balance`는 `0–4 ms` 지연에서 `6–7°` 피치로 안정 복구하지만, 제어 지연이 **`24 ms`**에 도달하면 위상 지연으로 피치가 `41.1°`까지 급등하며 붕괴한다.
 - **DYNAMIXEL-Q 열부하 집중**: 발목 전략 기반 푸시 리커버리에서 전체 열부하 프록시($\int \tau^2 dt$)의 대다수가 `ankle_pitch`와 `knee`에 집중됨을 정량 확인했다.
+- **후속 진단 (Lab 03 연계)**: Lab 02 격자에서 바닥 마찰(`0.35–1.00`) 열 간 결과가 동일하게 나타난 원인은 MuJoCo 기본 `max()` 마찰 결합 규칙(발바닥 충돌 geom `μ = 1.0`이 바닥 마찰을 마스킹) 때문이었으며, 이를 Lab 03의 `apply_k1_true_friction()`(바닥·발바닥 동시 스케일링)으로 진단·수정했다.
 
 ![Lab 02 Viability Map and Latency Cliff](results/lab02/viability_and_latency.png)
 
