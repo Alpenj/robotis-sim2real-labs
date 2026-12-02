@@ -1,0 +1,12 @@
+{
+  "baseline_name": "v0_pd_fixed",
+  "candidate_name": "v1_dcm_balance",
+  "total_pairs": 30,
+  "baseline_successes": 10,
+  "candidate_successes": 20,
+  "n01_candidate_only": 10,
+  "n10_baseline_only": 0,
+  "p_value": 0.0009765625,
+  "verdict": "BETTER",
+  "safety_regression": false
+}

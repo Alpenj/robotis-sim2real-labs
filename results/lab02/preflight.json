@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "nominal_zero_push_stand",
+      "passed": true,
+      "final_z_m": 0.795
+    },
+    {
+      "name": "extreme_impulse_fall_control",
+      "passed": true,
+      "failure_mode": "fall_tilt_exceeded"
+    }
+  ]
+}

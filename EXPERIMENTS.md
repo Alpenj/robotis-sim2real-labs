@@ -47,3 +47,31 @@
 > - **검증 범위**: 현재 검증 범위는 MuJoCo 시뮬레이션(외란 건틀릿·접촉 솔버 민감도)까지이며 실물 전이 검증은 미수행 상태입니다. 실물 투입 전 시뮬레이터 단계에서 구동기 지연·마찰·솔버 갭을 먼저 제거하는 데 초점을 맞췄습니다.
 >
 > 다음 편(Lab 02)에서는 ROBOTIS **AI SAPIENS (K1 rev2)** 이족 휴머노이드의 Push-Recovery 생존 영역(Viability Map)과 DYNAMIXEL-Q 토크·열부하($\int \tau^2 dt$) 분석을 이어갑니다.
+
+---
+
+## Lab 02 — ROBOTIS AI SAPIENS (`K1 rev2`) Push-Recovery Viability Kernel & Thermal Load
+
+### 1. 물리 모델 & 1원칙 디버깅 이력
+- **공식 스펙 반영**: `third_party/ai_sapiens/ai_sapiens_description/mujoco/k1_rev2/scene.xml` (총 질량 `37.55 kg`, 23 DoF, `QC080-240-R020-RE` ±96.864 N·m / `QC060-200-R020-RE` ±47.277 N·m).
+- **도립진자 임계 강성 진단**: 초기 `ankle_pitch kp = 80 N·m/rad`에서 무외력 전도 발생 → 37.55 kg K1의 발목당 도립진자 임계 강성 $mgh/2 \approx 127\text{ N}\cdot\text{m/rad}$ 미만임을 확인하고 `kp = 180, kd = 15`로 보정해 정지 안정화.
+- **관절 축 부호 검증**: `k1.xml`의 `ankle_pitch`(+Y, parent=shin, child=foot)는 양(+) 토크가 발끝을 눌러 CoM을 뒤로 밀고, `hip_pitch`는 양(+) 방향이 상체를 직립시키는 구조임을 텔레메트리로 검증.
+
+### 2. 정량 결과 (6×5 Paired Grid = 30 Pairs + 0–24 ms Latency Sweep)
+- `v0_pd_fixed`: **10/30 (33.3%)** (6 N·s까지 생존)
+- `v1_dcm_balance` (Capture Point / DCM $\xi = x + \dot{x}/\omega_n$ + 발목 CoP/고관절/팔 모멘텀): **20/30 (66.7%)** (10 N·s까지 생존, 6 N·s 피치 `7° → 1°` 저감, `n01=10, n10=0`, Exact McNemar `p = 0.00098 < 0.025`, 판정 **`BETTER`**, 안전 회귀 없음)
+- **구동기 지연 절벽 (`J = 10 N·s, μ = 0.65`)**: `0–4 ms`에서는 피치 `6–7°`로 안정 복구하나 **`24 ms`**에서 위상 지연으로 피치가 `41.1°`까지 급등하며 붕괴.
+- **DYNAMIXEL-Q 열부하 집중**: 발목 전략 복구 시 열부하 프록시($\int \tau^2 dt$)가 `ankle_pitch`와 `knee`에 집중되는 하드웨어 병목 확인.
+
+### 3. LinkedIn 공유용 요약 초안 (Lab 02 — Lab 01 게시 후 3~5일 간격 추천)
+
+> Sim-to-Real 갭 분석 시리즈 두 번째 실험(Lab 02)으로, ROBOTIS 공식 오픈소스 이족 휴머노이드 **AI SAPIENS (K1 rev2, 37.55 kg, 23 DoF)**의 **Push-Recovery 생존 영역(Viability Map)과 구동기 지연·열부하 분석**을 진행했습니다.
+>
+> - **제어기 비교**: 고정 PD(`v0_pd_fixed`) vs Capture Point / DCM($\xi = x + \dot{x}/\omega_n$) 기반 발목-고관절-팔 모멘텀 제어(`v1_dcm_balance`)
+> - **6×5 생존 영역 격자 (충격량 4–14 N·s × 마찰 0.35–1.00, 30쌍 Paired CRN)**:
+>   - `v0_pd_fixed`: **10/30 (33.3%)** (6 N·s 한계)
+>   - `v1_dcm_balance`: **20/30 (66.7%)** (10 N·s까지 복구, 생존 영역 2배 확장, Exact McNemar `p = 0.00098`)
+> - **Sim-to-Real 핵심 병목 2가지**:
+>   1. **구동기 지연 절벽**: 0–4 ms에서는 피치 6–7°로 안정 복구하지만, **24 ms 지연**에서 위상 지연으로 피치가 41.1°까지 급등하며 붕괴
+>   2. **DYNAMIXEL-Q 열부하($\int \tau^2 dt$) 편중**: 비보행 발목 전략 복구 시 열부하가 `ankle_pitch`와 `knee`에 집중됨을 정량 확인
+> - **검증 범위**: 현재 검증 범위는 MuJoCo 강체 시뮬레이션(생존 영역·구동기 지연·열부하 프록시 분석)까지이며 실물 전이 검증은 미수행 상태입니다. 실물 투입 전 제어 지연 한계와 구동기 부하 병목을 먼저 수치화하는 데 초점을 맞췄습니다.

@@ -1,0 +1,104 @@
+{
+  "v0_pd_fixed": [
+    {
+      "delay_ms": 0,
+      "success": false,
+      "peak_pitch_deg": 41.95,
+      "peak_dcm_err_m": 0.6428,
+      "total_thermal_i2t": 19486.1
+    },
+    {
+      "delay_ms": 4,
+      "success": false,
+      "peak_pitch_deg": 37.04,
+      "peak_dcm_err_m": 0.463,
+      "total_thermal_i2t": 49924.7
+    },
+    {
+      "delay_ms": 8,
+      "success": false,
+      "peak_pitch_deg": 28.95,
+      "peak_dcm_err_m": 0.3668,
+      "total_thermal_i2t": 33668.4
+    },
+    {
+      "delay_ms": 12,
+      "success": false,
+      "peak_pitch_deg": 22.96,
+      "peak_dcm_err_m": 0.5137,
+      "total_thermal_i2t": 63283.0
+    },
+    {
+      "delay_ms": 16,
+      "success": false,
+      "peak_pitch_deg": 34.97,
+      "peak_dcm_err_m": 0.2039,
+      "total_thermal_i2t": 71307.5
+    },
+    {
+      "delay_ms": 20,
+      "success": false,
+      "peak_pitch_deg": 31.97,
+      "peak_dcm_err_m": 0.2566,
+      "total_thermal_i2t": 20332.8
+    },
+    {
+      "delay_ms": 24,
+      "success": false,
+      "peak_pitch_deg": 27.74,
+      "peak_dcm_err_m": 0.2819,
+      "total_thermal_i2t": 31765.8
+    }
+  ],
+  "v1_dcm_balance": [
+    {
+      "delay_ms": 0,
+      "success": true,
+      "peak_pitch_deg": 7.3,
+      "peak_dcm_err_m": 0.2244,
+      "total_thermal_i2t": 72178.7
+    },
+    {
+      "delay_ms": 4,
+      "success": false,
+      "peak_pitch_deg": 5.92,
+      "peak_dcm_err_m": 0.7774,
+      "total_thermal_i2t": 68653.1
+    },
+    {
+      "delay_ms": 8,
+      "success": false,
+      "peak_pitch_deg": 10.76,
+      "peak_dcm_err_m": 0.4817,
+      "total_thermal_i2t": 44434.7
+    },
+    {
+      "delay_ms": 12,
+      "success": false,
+      "peak_pitch_deg": 24.5,
+      "peak_dcm_err_m": 0.1579,
+      "total_thermal_i2t": 49709.6
+    },
+    {
+      "delay_ms": 16,
+      "success": false,
+      "peak_pitch_deg": 15.13,
+      "peak_dcm_err_m": 0.2608,
+      "total_thermal_i2t": 30454.0
+    },
+    {
+      "delay_ms": 20,
+      "success": false,
+      "peak_pitch_deg": 13.36,
+      "peak_dcm_err_m": 0.1495,
+      "total_thermal_i2t": 49723.4
+    },
+    {
+      "delay_ms": 24,
+      "success": false,
+      "peak_pitch_deg": 40.94,
+      "peak_dcm_err_m": 0.2255,
+      "total_thermal_i2t": 44666.7
+    }
+  ]
+}

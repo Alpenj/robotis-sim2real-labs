@@ -1,0 +1,1207 @@
+{
+  "controller": "v1_dcm_balance",
+  "total": 30,
+  "survived": 20,
+  "episodes": [
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J4_mu35",
+        "seed_hex": "d1282901d177b39a",
+        "impulse_ns": 4.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.35,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948980357277357,
+        "final_pelvis_z_m": 0.7949194131982795,
+        "peak_pitch_deg": 0.489328675918706,
+        "peak_roll_deg": 0.0014492020442105492,
+        "peak_dcm_err_m": 0.027095711789039773,
+        "peak_torque_ratio": 0.13630705285563965,
+        "group_thermal_i2t": {
+          "hip_pitch": 6.3,
+          "hip_roll": 0.0,
+          "knee": 0.2,
+          "ankle_pitch": 51.4,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 5.2,
+          "hip_roll": 0.2,
+          "knee": 1.0,
+          "ankle_pitch": 13.6,
+          "ankle_roll": 2.7
+        },
+        "total_thermal_i2t": 71.0,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J4_mu50",
+        "seed_hex": "81b637ac0ac9d43a",
+        "impulse_ns": 4.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.5,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948980357277357,
+        "final_pelvis_z_m": 0.7949194131982795,
+        "peak_pitch_deg": 0.489328675918706,
+        "peak_roll_deg": 0.0014492020442105492,
+        "peak_dcm_err_m": 0.027095711789039773,
+        "peak_torque_ratio": 0.13630705285563965,
+        "group_thermal_i2t": {
+          "hip_pitch": 6.3,
+          "hip_roll": 0.0,
+          "knee": 0.2,
+          "ankle_pitch": 51.4,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 5.2,
+          "hip_roll": 0.2,
+          "knee": 1.0,
+          "ankle_pitch": 13.6,
+          "ankle_roll": 2.7
+        },
+        "total_thermal_i2t": 71.0,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J4_mu65",
+        "seed_hex": "8b870fe9b4163fcd",
+        "impulse_ns": 4.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.65,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948980357277357,
+        "final_pelvis_z_m": 0.7949194131982795,
+        "peak_pitch_deg": 0.489328675918706,
+        "peak_roll_deg": 0.0014492020442105492,
+        "peak_dcm_err_m": 0.027095711789039773,
+        "peak_torque_ratio": 0.13630705285563965,
+        "group_thermal_i2t": {
+          "hip_pitch": 6.3,
+          "hip_roll": 0.0,
+          "knee": 0.2,
+          "ankle_pitch": 51.4,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 5.2,
+          "hip_roll": 0.2,
+          "knee": 1.0,
+          "ankle_pitch": 13.6,
+          "ankle_roll": 2.7
+        },
+        "total_thermal_i2t": 71.0,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J4_mu80",
+        "seed_hex": "f6409c05f5b12829",
+        "impulse_ns": 4.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.8,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948980357277357,
+        "final_pelvis_z_m": 0.7949194131982795,
+        "peak_pitch_deg": 0.489328675918706,
+        "peak_roll_deg": 0.0014492020442105492,
+        "peak_dcm_err_m": 0.027095711789039773,
+        "peak_torque_ratio": 0.13630705285563965,
+        "group_thermal_i2t": {
+          "hip_pitch": 6.3,
+          "hip_roll": 0.0,
+          "knee": 0.2,
+          "ankle_pitch": 51.4,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 5.2,
+          "hip_roll": 0.2,
+          "knee": 1.0,
+          "ankle_pitch": 13.6,
+          "ankle_roll": 2.7
+        },
+        "total_thermal_i2t": 71.0,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J4_mu100",
+        "seed_hex": "57d052eb571fdd20",
+        "impulse_ns": 4.0,
+        "push_axis": "sagittal",
+        "floor_friction": 1.0,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948980357277357,
+        "final_pelvis_z_m": 0.7949194131982795,
+        "peak_pitch_deg": 0.489328675918706,
+        "peak_roll_deg": 0.0014492020442105492,
+        "peak_dcm_err_m": 0.027095711789039773,
+        "peak_torque_ratio": 0.13630705285563965,
+        "group_thermal_i2t": {
+          "hip_pitch": 6.3,
+          "hip_roll": 0.0,
+          "knee": 0.2,
+          "ankle_pitch": 51.4,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 5.2,
+          "hip_roll": 0.2,
+          "knee": 1.0,
+          "ankle_pitch": 13.6,
+          "ankle_roll": 2.7
+        },
+        "total_thermal_i2t": 71.0,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J6_mu35",
+        "seed_hex": "457690c9b71dd357",
+        "impulse_ns": 6.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.35,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948507976312204,
+        "final_pelvis_z_m": 0.7949183755643234,
+        "peak_pitch_deg": 0.7970740391456493,
+        "peak_roll_deg": 0.0011397308488371913,
+        "peak_dcm_err_m": 0.03969907616621762,
+        "peak_torque_ratio": 0.20161867927660787,
+        "group_thermal_i2t": {
+          "hip_pitch": 12.5,
+          "hip_roll": 0.0,
+          "knee": 0.5,
+          "ankle_pitch": 113.8,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 7.6,
+          "hip_roll": 0.2,
+          "knee": 1.4,
+          "ankle_pitch": 20.2,
+          "ankle_roll": 2.2
+        },
+        "total_thermal_i2t": 140.5,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J6_mu50",
+        "seed_hex": "c7180f326fa8c84f",
+        "impulse_ns": 6.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.5,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948507976312204,
+        "final_pelvis_z_m": 0.7949183755643234,
+        "peak_pitch_deg": 0.7970740391456493,
+        "peak_roll_deg": 0.0011397308488371913,
+        "peak_dcm_err_m": 0.03969907616621762,
+        "peak_torque_ratio": 0.20161867927660787,
+        "group_thermal_i2t": {
+          "hip_pitch": 12.5,
+          "hip_roll": 0.0,
+          "knee": 0.5,
+          "ankle_pitch": 113.8,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 7.6,
+          "hip_roll": 0.2,
+          "knee": 1.4,
+          "ankle_pitch": 20.2,
+          "ankle_roll": 2.2
+        },
+        "total_thermal_i2t": 140.5,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J6_mu65",
+        "seed_hex": "efa06db1ee4e8131",
+        "impulse_ns": 6.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.65,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948507976312204,
+        "final_pelvis_z_m": 0.7949183755643234,
+        "peak_pitch_deg": 0.7970740391456493,
+        "peak_roll_deg": 0.0011397308488371913,
+        "peak_dcm_err_m": 0.03969907616621762,
+        "peak_torque_ratio": 0.20161867927660787,
+        "group_thermal_i2t": {
+          "hip_pitch": 12.5,
+          "hip_roll": 0.0,
+          "knee": 0.5,
+          "ankle_pitch": 113.8,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 7.6,
+          "hip_roll": 0.2,
+          "knee": 1.4,
+          "ankle_pitch": 20.2,
+          "ankle_roll": 2.2
+        },
+        "total_thermal_i2t": 140.5,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J6_mu80",
+        "seed_hex": "a0febbebc58b856d",
+        "impulse_ns": 6.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.8,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948507976312204,
+        "final_pelvis_z_m": 0.7949183755643234,
+        "peak_pitch_deg": 0.7970740391456493,
+        "peak_roll_deg": 0.0011397308488371913,
+        "peak_dcm_err_m": 0.03969907616621762,
+        "peak_torque_ratio": 0.20161867927660787,
+        "group_thermal_i2t": {
+          "hip_pitch": 12.5,
+          "hip_roll": 0.0,
+          "knee": 0.5,
+          "ankle_pitch": 113.8,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 7.6,
+          "hip_roll": 0.2,
+          "knee": 1.4,
+          "ankle_pitch": 20.2,
+          "ankle_roll": 2.2
+        },
+        "total_thermal_i2t": 140.5,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J6_mu100",
+        "seed_hex": "50c1ba6409622efb",
+        "impulse_ns": 6.0,
+        "push_axis": "sagittal",
+        "floor_friction": 1.0,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7948507976312204,
+        "final_pelvis_z_m": 0.7949183755643234,
+        "peak_pitch_deg": 0.7970740391456493,
+        "peak_roll_deg": 0.0011397308488371913,
+        "peak_dcm_err_m": 0.03969907616621762,
+        "peak_torque_ratio": 0.20161867927660787,
+        "group_thermal_i2t": {
+          "hip_pitch": 12.5,
+          "hip_roll": 0.0,
+          "knee": 0.5,
+          "ankle_pitch": 113.8,
+          "ankle_roll": 0.1
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 7.6,
+          "hip_roll": 0.2,
+          "knee": 1.4,
+          "ankle_pitch": 20.2,
+          "ankle_roll": 2.2
+        },
+        "total_thermal_i2t": 140.5,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J8_mu35",
+        "seed_hex": "8771ccc23bf53f76",
+        "impulse_ns": 8.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.35,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7901188533133071,
+        "final_pelvis_z_m": 0.7941115412281978,
+        "peak_pitch_deg": 4.746179372523652,
+        "peak_roll_deg": 2.4825712773127133,
+        "peak_dcm_err_m": 0.1521886478556647,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.2,
+          "hip_roll": 1309.9,
+          "knee": 18301.7,
+          "ankle_pitch": 34619.9,
+          "ankle_roll": 10323.7
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 59.0,
+          "hip_roll": 55.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 73216.8,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J8_mu50",
+        "seed_hex": "c018342fa3266007",
+        "impulse_ns": 8.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.5,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7901188533133071,
+        "final_pelvis_z_m": 0.7941115412281978,
+        "peak_pitch_deg": 4.746179372523652,
+        "peak_roll_deg": 2.4825712773127133,
+        "peak_dcm_err_m": 0.1521886478556647,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.2,
+          "hip_roll": 1309.9,
+          "knee": 18301.7,
+          "ankle_pitch": 34619.9,
+          "ankle_roll": 10323.7
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 59.0,
+          "hip_roll": 55.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 73216.8,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J8_mu65",
+        "seed_hex": "92ae30053363ac03",
+        "impulse_ns": 8.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.65,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7901188533133071,
+        "final_pelvis_z_m": 0.7941115412281978,
+        "peak_pitch_deg": 4.746179372523652,
+        "peak_roll_deg": 2.4825712773127133,
+        "peak_dcm_err_m": 0.1521886478556647,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.2,
+          "hip_roll": 1309.9,
+          "knee": 18301.7,
+          "ankle_pitch": 34619.9,
+          "ankle_roll": 10323.7
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 59.0,
+          "hip_roll": 55.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 73216.8,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J8_mu80",
+        "seed_hex": "c5a9f3548dbf0ddc",
+        "impulse_ns": 8.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.8,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7901188533133071,
+        "final_pelvis_z_m": 0.7941115412281978,
+        "peak_pitch_deg": 4.746179372523652,
+        "peak_roll_deg": 2.4825712773127133,
+        "peak_dcm_err_m": 0.1521886478556647,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.2,
+          "hip_roll": 1309.9,
+          "knee": 18301.7,
+          "ankle_pitch": 34619.9,
+          "ankle_roll": 10323.7
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 59.0,
+          "hip_roll": 55.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 73216.8,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J8_mu100",
+        "seed_hex": "0639d5bd0297bf3c",
+        "impulse_ns": 8.0,
+        "push_axis": "sagittal",
+        "floor_friction": 1.0,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7901188533133071,
+        "final_pelvis_z_m": 0.7941115412281978,
+        "peak_pitch_deg": 4.746179372523652,
+        "peak_roll_deg": 2.4825712773127133,
+        "peak_dcm_err_m": 0.1521886478556647,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.2,
+          "hip_roll": 1309.9,
+          "knee": 18301.7,
+          "ankle_pitch": 34619.9,
+          "ankle_roll": 10323.7
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 59.0,
+          "hip_roll": 55.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 73216.8,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J10_mu35",
+        "seed_hex": "80c993159f71adb5",
+        "impulse_ns": 10.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.35,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7866366601638777,
+        "final_pelvis_z_m": 0.7866366601638777,
+        "peak_pitch_deg": 7.2973242531560825,
+        "peak_roll_deg": 1.78682448060122,
+        "peak_dcm_err_m": 0.22441061825770586,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.3,
+          "hip_roll": 1187.6,
+          "knee": 17868.2,
+          "ankle_pitch": 33588.6,
+          "ankle_roll": 10347.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 55.3,
+          "hip_roll": 45.5,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 72178.7,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J10_mu50",
+        "seed_hex": "1c70366d02390622",
+        "impulse_ns": 10.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.5,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7866366601638777,
+        "final_pelvis_z_m": 0.7866366601638777,
+        "peak_pitch_deg": 7.2973242531560825,
+        "peak_roll_deg": 1.78682448060122,
+        "peak_dcm_err_m": 0.22441061825770586,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.3,
+          "hip_roll": 1187.6,
+          "knee": 17868.2,
+          "ankle_pitch": 33588.6,
+          "ankle_roll": 10347.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 55.3,
+          "hip_roll": 45.5,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 72178.7,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J10_mu65",
+        "seed_hex": "056bb7eef7ca57f2",
+        "impulse_ns": 10.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.65,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7866366601638777,
+        "final_pelvis_z_m": 0.7866366601638777,
+        "peak_pitch_deg": 7.2973242531560825,
+        "peak_roll_deg": 1.78682448060122,
+        "peak_dcm_err_m": 0.22441061825770586,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.3,
+          "hip_roll": 1187.6,
+          "knee": 17868.2,
+          "ankle_pitch": 33588.6,
+          "ankle_roll": 10347.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 55.3,
+          "hip_roll": 45.5,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 72178.7,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J10_mu80",
+        "seed_hex": "83fa753910f687bf",
+        "impulse_ns": 10.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.8,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7866366601638777,
+        "final_pelvis_z_m": 0.7866366601638777,
+        "peak_pitch_deg": 7.2973242531560825,
+        "peak_roll_deg": 1.78682448060122,
+        "peak_dcm_err_m": 0.22441061825770586,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.3,
+          "hip_roll": 1187.6,
+          "knee": 17868.2,
+          "ankle_pitch": 33588.6,
+          "ankle_roll": 10347.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 55.3,
+          "hip_roll": 45.5,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 72178.7,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J10_mu100",
+        "seed_hex": "4cb80273106913f0",
+        "impulse_ns": 10.0,
+        "push_axis": "sagittal",
+        "floor_friction": 1.0,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "min_pelvis_z_m": 0.7866366601638777,
+        "final_pelvis_z_m": 0.7866366601638777,
+        "peak_pitch_deg": 7.2973242531560825,
+        "peak_roll_deg": 1.78682448060122,
+        "peak_dcm_err_m": 0.22441061825770586,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 3148.3,
+          "hip_roll": 1187.6,
+          "knee": 17868.2,
+          "ankle_pitch": 33588.6,
+          "ankle_roll": 10347.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 55.3,
+          "hip_roll": 45.5,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 72178.7,
+        "duration_s": 3.1799999999998714
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J12_mu35",
+        "seed_hex": "bb276472f988af78",
+        "impulse_ns": 12.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.35,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5771413567131314,
+        "final_pelvis_z_m": 0.5771413567131314,
+        "peak_pitch_deg": 32.40698952219367,
+        "peak_roll_deg": 1.5993911259958062,
+        "peak_dcm_err_m": 0.6196617752851522,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1753.1,
+          "hip_roll": 621.6,
+          "knee": 9612.3,
+          "ankle_pitch": 19294.0,
+          "ankle_roll": 6854.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 51.4,
+          "hip_roll": 49.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 43656.3,
+        "duration_s": 2.239999999999975
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J12_mu50",
+        "seed_hex": "eab693af6d518b5a",
+        "impulse_ns": 12.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.5,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5771413567131314,
+        "final_pelvis_z_m": 0.5771413567131314,
+        "peak_pitch_deg": 32.40698952219367,
+        "peak_roll_deg": 1.5993911259958062,
+        "peak_dcm_err_m": 0.6196617752851522,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1753.1,
+          "hip_roll": 621.6,
+          "knee": 9612.3,
+          "ankle_pitch": 19294.0,
+          "ankle_roll": 6854.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 51.4,
+          "hip_roll": 49.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 43656.3,
+        "duration_s": 2.239999999999975
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J12_mu65",
+        "seed_hex": "1ddb30df2dcebb87",
+        "impulse_ns": 12.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.65,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5771413567131314,
+        "final_pelvis_z_m": 0.5771413567131314,
+        "peak_pitch_deg": 32.40698952219367,
+        "peak_roll_deg": 1.5993911259958062,
+        "peak_dcm_err_m": 0.6196617752851522,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1753.1,
+          "hip_roll": 621.6,
+          "knee": 9612.3,
+          "ankle_pitch": 19294.0,
+          "ankle_roll": 6854.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 51.4,
+          "hip_roll": 49.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 43656.3,
+        "duration_s": 2.239999999999975
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J12_mu80",
+        "seed_hex": "1e6d5baba3f657b7",
+        "impulse_ns": 12.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.8,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5771413567131314,
+        "final_pelvis_z_m": 0.5771413567131314,
+        "peak_pitch_deg": 32.40698952219367,
+        "peak_roll_deg": 1.5993911259958062,
+        "peak_dcm_err_m": 0.6196617752851522,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1753.1,
+          "hip_roll": 621.6,
+          "knee": 9612.3,
+          "ankle_pitch": 19294.0,
+          "ankle_roll": 6854.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 51.4,
+          "hip_roll": 49.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 43656.3,
+        "duration_s": 2.239999999999975
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J12_mu100",
+        "seed_hex": "07cac20ec8ec7a2e",
+        "impulse_ns": 12.0,
+        "push_axis": "sagittal",
+        "floor_friction": 1.0,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5771413567131314,
+        "final_pelvis_z_m": 0.5771413567131314,
+        "peak_pitch_deg": 32.40698952219367,
+        "peak_roll_deg": 1.5993911259958062,
+        "peak_dcm_err_m": 0.6196617752851522,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1753.1,
+          "hip_roll": 621.6,
+          "knee": 9612.3,
+          "ankle_pitch": 19294.0,
+          "ankle_roll": 6854.9
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 51.4,
+          "hip_roll": 49.0,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 43656.3,
+        "duration_s": 2.239999999999975
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J14_mu35",
+        "seed_hex": "4c72555bd183f74e",
+        "impulse_ns": 14.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.35,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5648085279083622,
+        "final_pelvis_z_m": 0.5648085279083622,
+        "peak_pitch_deg": 34.022736552314505,
+        "peak_roll_deg": 2.386757444502072,
+        "peak_dcm_err_m": 0.7372327599621724,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1238.1,
+          "hip_roll": 378.4,
+          "knee": 6360.6,
+          "ankle_pitch": 13226.6,
+          "ankle_roll": 4704.3
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 62.1,
+          "hip_roll": 37.9,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 29408.5,
+        "duration_s": 1.7400000000000013
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J14_mu50",
+        "seed_hex": "5896b738ce0385fb",
+        "impulse_ns": 14.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.5,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5648085279083622,
+        "final_pelvis_z_m": 0.5648085279083622,
+        "peak_pitch_deg": 34.022736552314505,
+        "peak_roll_deg": 2.386757444502072,
+        "peak_dcm_err_m": 0.7372327599621724,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1238.1,
+          "hip_roll": 378.4,
+          "knee": 6360.6,
+          "ankle_pitch": 13226.6,
+          "ankle_roll": 4704.3
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 62.1,
+          "hip_roll": 37.9,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 29408.5,
+        "duration_s": 1.7400000000000013
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J14_mu65",
+        "seed_hex": "1b10300b67983278",
+        "impulse_ns": 14.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.65,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5648085279083622,
+        "final_pelvis_z_m": 0.5648085279083622,
+        "peak_pitch_deg": 34.022736552314505,
+        "peak_roll_deg": 2.386757444502072,
+        "peak_dcm_err_m": 0.7372327599621724,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1238.1,
+          "hip_roll": 378.4,
+          "knee": 6360.6,
+          "ankle_pitch": 13226.6,
+          "ankle_roll": 4704.3
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 62.1,
+          "hip_roll": 37.9,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 29408.5,
+        "duration_s": 1.7400000000000013
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J14_mu80",
+        "seed_hex": "b64c61e445b3e96f",
+        "impulse_ns": 14.0,
+        "push_axis": "sagittal",
+        "floor_friction": 0.8,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5648085279083622,
+        "final_pelvis_z_m": 0.5648085279083622,
+        "peak_pitch_deg": 34.022736552314505,
+        "peak_roll_deg": 2.386757444502072,
+        "peak_dcm_err_m": 0.7372327599621724,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1238.1,
+          "hip_roll": 378.4,
+          "knee": 6360.6,
+          "ankle_pitch": 13226.6,
+          "ankle_roll": 4704.3
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 62.1,
+          "hip_roll": 37.9,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 29408.5,
+        "duration_s": 1.7400000000000013
+      }
+    },
+    {
+      "controller_name": "v1_dcm_balance",
+      "scenario": {
+        "scenario_id": "sagittal_J14_mu100",
+        "seed_hex": "2a9d0b52035ee032",
+        "impulse_ns": 14.0,
+        "push_axis": "sagittal",
+        "floor_friction": 1.0,
+        "control_delay_ms": 0,
+        "solver_cone": "elliptic",
+        "push_start_s": 0.6,
+        "push_duration_s": 0.1
+      },
+      "success": false,
+      "failure_mode": "fall_pelvis_drop",
+      "metrics": {
+        "min_pelvis_z_m": 0.5648085279083622,
+        "final_pelvis_z_m": 0.5648085279083622,
+        "peak_pitch_deg": 34.022736552314505,
+        "peak_roll_deg": 2.386757444502072,
+        "peak_dcm_err_m": 0.7372327599621724,
+        "peak_torque_ratio": 1.0,
+        "group_thermal_i2t": {
+          "hip_pitch": 1238.1,
+          "hip_roll": 378.4,
+          "knee": 6360.6,
+          "ankle_pitch": 13226.6,
+          "ankle_roll": 4704.3
+        },
+        "group_peak_torque_pct": {
+          "hip_pitch": 62.1,
+          "hip_roll": 37.9,
+          "knee": 100.0,
+          "ankle_pitch": 100.0,
+          "ankle_roll": 100.0
+        },
+        "total_thermal_i2t": 29408.5,
+        "duration_s": 1.7400000000000013
+      }
+    }
+  ]
+}

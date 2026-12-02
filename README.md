@@ -10,7 +10,7 @@ ROBOTIS 공식 오픈소스 휴머노이드 MuJoCo 모델(`AI Worker FFW-SG2`, `
 | Lab | 플랫폼 (공식 MJCF) | 핵심 Sim-to-Real 주제 | 상태 |
 |---|---|---|---|
 | **Lab 01** | **ROBOTIS AI Worker (`FFW-SG2`)** | 편심 무게중심(Off-Center CoM) 양팔 협조 이송 + T0–T4 Paired CRN 건틀릿 + 5축 갭 민감도 스윕 | **완료** |
-| **Lab 02** | **ROBOTIS AI SAPIENS (`K1 rev2`)** | 이족 휴머노이드 Push-Recovery 생존 영역(Viability Map) + DYNAMIXEL-Q 토크 포화·열부하($\int \tau^2 dt$) 검증 | 예정 |
+| **Lab 02** | **ROBOTIS AI SAPIENS (`K1 rev2`)** | 이족 휴머노이드 Push-Recovery 생존 영역(Viability Map) + 0–24 ms 구동기 지연 절벽 + DYNAMIXEL-Q 열부하($\int \tau^2 dt$) | **완료** |
 | **Lab 03** | **AI Worker + AI SAPIENS 통합** | MuJoCo 접촉 솔버(`cone`/`impratio`/`noslip`)·구동기 지연·관성/마찰 오차 Cross-Platform SysID 민감도 연구 | 예정 |
 
 ---
@@ -46,6 +46,30 @@ ROBOTIS 공식 오픈소스 휴머노이드 MuJoCo 모델(`AI Worker FFW-SG2`, `
 
 ---
 
+## Lab 02: ROBOTIS AI SAPIENS (`K1 rev2`) Push-Recovery 생존 영역 & DYNAMIXEL-Q 열부하 분석
+
+공식 [`ROBOTIS-GIT/ai_sapiens`](https://github.com/ROBOTIS-GIT/ai_sapiens)의 `k1_rev2/scene.xml` (37.55 kg, 23 DoF, DYNAMIXEL-Q `QC080-240` ±96.864 N·m / `QC060-200` ±47.277 N·m)을 기반으로, 비보행(non-stepping) 기립 상태에서 **Capture Point / DCM ($\xi = x + \dot{x}/\omega_n$)** 기반 발목-고관절-팔 모멘텀 푸시 리커버리 제어기(`v1_dcm_balance`)와 고정 PD 제어기(`v0_pd_fixed`)를 6×5 격자(충격량 `4–14 N·s` × 바닥 마찰 `0.35–1.00`)로 쌍체 검증했다.
+
+### 1. 핵심 결과 (Paired 6×5 Viability Grid = 30 Pairs)
+
+| Controller | Viability Kernel Survival | Max Recovered Impulse | Exact McNemar Verdict | Safety Regression |
+|---|---:|---:|---|---|
+| `v0_pd_fixed` | **10/30 (33.3%)** | 6 N·s | Baseline | — |
+| `v1_dcm_balance` | **20/30 (66.7%)** | **10 N·s** | **`BETTER`** (`n01=10, n10=0, p=0.00098`) | `false` |
+
+### 2. 구동기 지연 절벽(Latency Cliff) & DYNAMIXEL-Q 열부하
+
+- **지연 절벽 (`J = 10 N·s, μ = 0.65`)**: `v1_dcm_balance`는 `0–4 ms` 지연에서 `6–7°` 피치로 안정 복구하지만, 제어 지연이 **`24 ms`**에 도달하면 위상 지연으로 피치가 `41.1°`까지 급등하며 붕괴한다.
+- **DYNAMIXEL-Q 열부하 집중**: 발목 전략 기반 푸시 리커버리에서 전체 열부하 프록시($\int \tau^2 dt$)의 대다수가 `ankle_pitch`와 `knee`에 집중됨을 정량 확인했다.
+
+![Lab 02 Viability Map and Latency Cliff](results/lab02/viability_and_latency.png)
+
+![Lab 02 DCM and Thermal Diagnostics](results/lab02/dcm_and_thermal.png)
+
+- Before/After 비교 영상 (`J = 8 N·s, μ = 0.35`, 동일 조건에서 `v0_pd_fixed` 전도 vs `v1_dcm_balance` 복구): [results/lab02/comparison_k1_push_before_after.mp4](results/lab02/comparison_k1_push_before_after.mp4)
+
+---
+
 ## 빠른 재현 (Quickstart)
 
 ```bash
@@ -55,11 +79,14 @@ uv sync --python 3.12 --extra dev
 # 2. 공식 ROBOTIS MuJoCo 에셋 내려받기 (third_party/)
 uv run python scripts/fetch_robotis_assets.py
 
-# 3. 단위·통합 테스트 실행
+# 3. 전체 단위·통합 테스트 실행 (Lab 01 + Lab 02, 7 passed)
 uv run pytest -v
 
-# 4. Lab 01 전체 벤치마크 (Paired CRN + 민감도 스윕 + 차트/MP4 렌더링)
+# 4. Lab 01 전체 벤치마크 (AI Worker FFW-SG2)
 uv run sim2real-lab01 --episodes-per-tier 6 --seed 42 --demo-episode 0 --output-dir results/lab01
+
+# 5. Lab 02 전체 벤치마크 (AI SAPIENS K1 rev2)
+uv run sim2real-lab02 --seed 42 --output-dir results/lab02
 ```
 
 ---
