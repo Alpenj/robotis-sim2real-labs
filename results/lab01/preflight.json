@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "required_entities",
+      "passed": true
+    },
+    {
+      "name": "resting_stability_finite",
+      "passed": true
+    },
+    {
+      "name": "negative_goal_control",
+      "passed": true,
+      "z_m": 0.8799
+    },
+    {
+      "name": "positive_goal_control",
+      "passed": true,
+      "z_m": 1.03
+    }
+  ]
+}

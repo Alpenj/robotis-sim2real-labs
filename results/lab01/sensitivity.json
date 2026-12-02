@@ -1,0 +1,42 @@
+[
+  {
+    "factor": "CoM Shift (+10 cm, 2.2 kg)",
+    "success": true,
+    "failure_mode": "ok",
+    "max_lifted_roll_deg": 3.51,
+    "max_box_z_m": 1.018,
+    "peak_contact_force_n": 45.5
+  },
+  {
+    "factor": "Low Friction (0.50x)",
+    "success": true,
+    "failure_mode": "ok",
+    "max_lifted_roll_deg": 0.78,
+    "max_box_z_m": 1.024,
+    "peak_contact_force_n": 40.7
+  },
+  {
+    "factor": "Actuator Latency (40 ms)",
+    "success": true,
+    "failure_mode": "ok",
+    "max_lifted_roll_deg": 0.73,
+    "max_box_z_m": 1.02,
+    "peak_contact_force_n": 40.8
+  },
+  {
+    "factor": "Box Pose Error (+20 mm)",
+    "success": true,
+    "failure_mode": "ok",
+    "max_lifted_roll_deg": 3.9,
+    "max_box_z_m": 1.04,
+    "peak_contact_force_n": 40.5
+  },
+  {
+    "factor": "Solver Cone (Pyramidal, impratio=1)",
+    "success": false,
+    "failure_mode": "insufficient_lift_hold",
+    "max_lifted_roll_deg": 5.25,
+    "max_box_z_m": 0.996,
+    "peak_contact_force_n": 42.3
+  }
+]

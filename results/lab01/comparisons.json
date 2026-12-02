@@ -1,0 +1,38 @@
+{
+  "v0_vs_v1": {
+    "baseline_name": "v0_symmetric",
+    "candidate_name": "v1_load_balanced",
+    "total_pairs": 30,
+    "baseline_successes": 17,
+    "candidate_successes": 27,
+    "n01_candidate_only": 10,
+    "n10_baseline_only": 0,
+    "p_value": 0.0009765625,
+    "verdict": "BETTER",
+    "safety_regression": false
+  },
+  "v0_vs_v2": {
+    "baseline_name": "v0_symmetric",
+    "candidate_name": "v2_fault_aware",
+    "total_pairs": 30,
+    "baseline_successes": 17,
+    "candidate_successes": 30,
+    "n01_candidate_only": 13,
+    "n10_baseline_only": 0,
+    "p_value": 0.0001220703125,
+    "verdict": "BETTER",
+    "safety_regression": false
+  },
+  "v1_vs_v2": {
+    "baseline_name": "v1_load_balanced",
+    "candidate_name": "v2_fault_aware",
+    "total_pairs": 30,
+    "baseline_successes": 27,
+    "candidate_successes": 30,
+    "n01_candidate_only": 3,
+    "n10_baseline_only": 0,
+    "p_value": 0.125,
+    "verdict": "INDISTINGUISHABLE",
+    "safety_regression": false
+  }
+}

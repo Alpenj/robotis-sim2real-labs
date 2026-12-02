@@ -1,0 +1,1091 @@
+{
+  "controller": "v0_symmetric",
+  "total_episodes": 30,
+  "total_successes": 17,
+  "episodes": [
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 0,
+        "seed_hex": "2ae95e15d90540fc",
+        "box_pos_offset_m": [
+          0.0,
+          0.0
+        ],
+        "com_y_offset_m": 0.0,
+        "ballast_mass_kg": 1.0,
+        "friction_scale": 1.0,
+        "actuator_kp_scale": 1.0,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0240049339197295,
+        "final_box_z_m": 1.0231399838899755,
+        "hold_achieved_s": 1.660000000000001,
+        "max_lifted_roll_deg": 0.10433961809311423,
+        "peak_contact_force_n": 40.271089419928835,
+        "mean_torque_asymmetry": 0.026272410947317734,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 1,
+        "seed_hex": "994ce30508fb28d1",
+        "box_pos_offset_m": [
+          0.0,
+          0.0
+        ],
+        "com_y_offset_m": 0.0,
+        "ballast_mass_kg": 1.0,
+        "friction_scale": 1.0,
+        "actuator_kp_scale": 1.0,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0240049339197295,
+        "final_box_z_m": 1.0231399838899755,
+        "hold_achieved_s": 1.660000000000001,
+        "max_lifted_roll_deg": 0.10433961809311423,
+        "peak_contact_force_n": 40.271089419928835,
+        "mean_torque_asymmetry": 0.026272410947317734,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 2,
+        "seed_hex": "4827ca2cd2522d5c",
+        "box_pos_offset_m": [
+          0.0,
+          0.0
+        ],
+        "com_y_offset_m": 0.0,
+        "ballast_mass_kg": 1.0,
+        "friction_scale": 1.0,
+        "actuator_kp_scale": 1.0,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0240049339197295,
+        "final_box_z_m": 1.0231399838899755,
+        "hold_achieved_s": 1.660000000000001,
+        "max_lifted_roll_deg": 0.10433961809311423,
+        "peak_contact_force_n": 40.271089419928835,
+        "mean_torque_asymmetry": 0.026272410947317734,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 3,
+        "seed_hex": "c6ced08d6a07a7e4",
+        "box_pos_offset_m": [
+          0.0,
+          0.0
+        ],
+        "com_y_offset_m": 0.0,
+        "ballast_mass_kg": 1.0,
+        "friction_scale": 1.0,
+        "actuator_kp_scale": 1.0,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0240049339197295,
+        "final_box_z_m": 1.0231399838899755,
+        "hold_achieved_s": 1.660000000000001,
+        "max_lifted_roll_deg": 0.10433961809311423,
+        "peak_contact_force_n": 40.271089419928835,
+        "mean_torque_asymmetry": 0.026272410947317734,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 4,
+        "seed_hex": "9ac3524661ddbe57",
+        "box_pos_offset_m": [
+          0.0,
+          0.0
+        ],
+        "com_y_offset_m": 0.0,
+        "ballast_mass_kg": 1.0,
+        "friction_scale": 1.0,
+        "actuator_kp_scale": 1.0,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0240049339197295,
+        "final_box_z_m": 1.0231399838899755,
+        "hold_achieved_s": 1.660000000000001,
+        "max_lifted_roll_deg": 0.10433961809311423,
+        "peak_contact_force_n": 40.271089419928835,
+        "mean_torque_asymmetry": 0.026272410947317734,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 5,
+        "seed_hex": "f3032a52d94f97d2",
+        "box_pos_offset_m": [
+          0.0,
+          0.0
+        ],
+        "com_y_offset_m": 0.0,
+        "ballast_mass_kg": 1.0,
+        "friction_scale": 1.0,
+        "actuator_kp_scale": 1.0,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0240049339197295,
+        "final_box_z_m": 1.0231399838899755,
+        "hold_achieved_s": 1.660000000000001,
+        "max_lifted_roll_deg": 0.10433961809311423,
+        "peak_contact_force_n": 40.271089419928835,
+        "mean_torque_asymmetry": 0.026272410947317734,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 0,
+        "seed_hex": "3db9a0768d5a12e9",
+        "box_pos_offset_m": [
+          0.0020222257833599194,
+          -0.005955687718508388
+        ],
+        "com_y_offset_m": 0.05464500527648442,
+        "ballast_mass_kg": 1.5835890974172955,
+        "friction_scale": 1.071605703978288,
+        "actuator_kp_scale": 1.114796973313942,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.0015,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0231863928583425,
+        "final_box_z_m": 1.0222229614074891,
+        "hold_achieved_s": 1.640000000000001,
+        "max_lifted_roll_deg": 2.434486100941501,
+        "peak_contact_force_n": 42.407425685129354,
+        "mean_torque_asymmetry": 1.7404582422241393,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 1,
+        "seed_hex": "570d25bf55a5de53",
+        "box_pos_offset_m": [
+          0.011810140003844317,
+          0.007981242015817711
+        ],
+        "com_y_offset_m": -0.04279767497559754,
+        "ballast_mass_kg": 1.5799991516004137,
+        "friction_scale": 1.1080178299336325,
+        "actuator_kp_scale": 0.9670750826614516,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0015,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0276657682511339,
+        "final_box_z_m": 1.0265838972046872,
+        "hold_achieved_s": 1.680000000000001,
+        "max_lifted_roll_deg": 2.8309995215402526,
+        "peak_contact_force_n": 41.54028223926791,
+        "mean_torque_asymmetry": 1.479019038922692,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 2,
+        "seed_hex": "917bb3228b36c81e",
+        "box_pos_offset_m": [
+          -0.008077330735696865,
+          -0.005921104155125707
+        ],
+        "com_y_offset_m": 0.045618308304719295,
+        "ballast_mass_kg": 1.416036757420125,
+        "friction_scale": 0.85937208429987,
+        "actuator_kp_scale": 0.9898958133983572,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.0015,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0162505828111414,
+        "final_box_z_m": 1.0153427397431305,
+        "hold_achieved_s": 1.580000000000001,
+        "max_lifted_roll_deg": 2.2835713530231936,
+        "peak_contact_force_n": 41.29178355838812,
+        "mean_torque_asymmetry": 1.2690059027875675,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 3,
+        "seed_hex": "8e2c06324346c2bf",
+        "box_pos_offset_m": [
+          0.010776796567852603,
+          -0.008786971097327546
+        ],
+        "com_y_offset_m": -0.06289740878432616,
+        "ballast_mass_kg": 1.454339412242892,
+        "friction_scale": 0.9838193047364633,
+        "actuator_kp_scale": 1.0602772792159096,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.0015,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0281527797483618,
+        "final_box_z_m": 1.0272208559445166,
+        "hold_achieved_s": 1.680000000000001,
+        "max_lifted_roll_deg": 0.27589442313074863,
+        "peak_contact_force_n": 42.22133231001731,
+        "mean_torque_asymmetry": 1.9704874041215599,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 4,
+        "seed_hex": "3da0f16aa99ee328",
+        "box_pos_offset_m": [
+          0.005613035017530424,
+          0.0014232471462263287
+        ],
+        "com_y_offset_m": 0.06329267050800602,
+        "ballast_mass_kg": 1.5095366639344823,
+        "friction_scale": 0.9713303737591265,
+        "actuator_kp_scale": 1.100077017967005,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0015,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.026620449480906,
+        "final_box_z_m": 1.0256378386643812,
+        "hold_achieved_s": 1.680000000000001,
+        "max_lifted_roll_deg": 1.2344561438723327,
+        "peak_contact_force_n": 42.5381513029198,
+        "mean_torque_asymmetry": 1.8960927251932298,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 5,
+        "seed_hex": "b2961590cf52d0fa",
+        "box_pos_offset_m": [
+          0.006414761147426177,
+          -0.00792096683730589
+        ],
+        "com_y_offset_m": -0.048813482194569255,
+        "ballast_mass_kg": 1.2524253754273067,
+        "friction_scale": 0.9369129013293266,
+        "actuator_kp_scale": 1.0210909060085256,
+        "control_delay_steps": 0,
+        "obs_noise_std_m": 0.0015,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0278572447617667,
+        "final_box_z_m": 1.0269139493681505,
+        "hold_achieved_s": 1.700000000000001,
+        "max_lifted_roll_deg": 0.5504628737107934,
+        "peak_contact_force_n": 41.35616675659504,
+        "mean_torque_asymmetry": 1.3284666732838157,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 0,
+        "seed_hex": "983bd57ecfccdb25",
+        "box_pos_offset_m": [
+          0.010916822047638435,
+          0.07053700435875067
+        ],
+        "com_y_offset_m": 0.08406905233870134,
+        "ballast_mass_kg": 2.0476418799994507,
+        "friction_scale": 0.6147462899515597,
+        "actuator_kp_scale": 1.0172129033566508,
+        "control_delay_steps": 2,
+        "obs_noise_std_m": 0.003,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "excessive_roll_tilt",
+      "metrics": {
+        "max_box_z_m": 0.9446795236821737,
+        "final_box_z_m": 0.8798926895405962,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 22.290558574248436,
+        "peak_contact_force_n": 104.16475686076662,
+        "mean_torque_asymmetry": 11.863748309803222,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 1,
+        "seed_hex": "cdfd2cd097b43044",
+        "box_pos_offset_m": [
+          -0.017489273115990335,
+          -0.06265568221765103
+        ],
+        "com_y_offset_m": -0.10977560367871919,
+        "ballast_mass_kg": 2.736183505560923,
+        "friction_scale": 0.43857095181172917,
+        "actuator_kp_scale": 1.0014755501615993,
+        "control_delay_steps": 2,
+        "obs_noise_std_m": 0.003,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "safety_violation:excessive_contact_force:236.2N",
+      "metrics": {
+        "max_box_z_m": 0.939765341544501,
+        "final_box_z_m": 0.8798931808400294,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 20.30342504555429,
+        "peak_contact_force_n": 236.1525170738249,
+        "mean_torque_asymmetry": 10.718485414590056,
+        "duration_s": 6.019999999999559,
+        "safety_violations": [
+          "excessive_contact_force:236.2N"
+        ]
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 2,
+        "seed_hex": "f9b3e863ef5bead3",
+        "box_pos_offset_m": [
+          0.011896974708958147,
+          0.06627057110907111
+        ],
+        "com_y_offset_m": 0.09373729720234833,
+        "ballast_mass_kg": 2.2199652686163454,
+        "friction_scale": 0.45848939367044944,
+        "actuator_kp_scale": 1.0289920654466895,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.003,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "slip_or_lift_drop",
+      "metrics": {
+        "max_box_z_m": 0.9289750190111165,
+        "final_box_z_m": 0.8798928334528747,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 19.462201018712346,
+        "peak_contact_force_n": 107.03959289363158,
+        "mean_torque_asymmetry": 12.835294214738552,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 3,
+        "seed_hex": "57a9f4e8f8440653",
+        "box_pos_offset_m": [
+          0.004337999999860863,
+          -0.05646899576540047
+        ],
+        "com_y_offset_m": -0.08794229559760865,
+        "ballast_mass_kg": 2.181570539989977,
+        "friction_scale": 0.4469835725893906,
+        "actuator_kp_scale": 0.8801618324947778,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.003,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "excessive_roll_tilt",
+      "metrics": {
+        "max_box_z_m": 0.9338355752316073,
+        "final_box_z_m": 0.8798927563247392,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 18.715078430595714,
+        "peak_contact_force_n": 112.33299933111564,
+        "mean_torque_asymmetry": 11.515312806798798,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 4,
+        "seed_hex": "3db095075cfde535",
+        "box_pos_offset_m": [
+          -0.016722531823264247,
+          0.0655668268085271
+        ],
+        "com_y_offset_m": 0.09124989320555871,
+        "ballast_mass_kg": 2.2884417176482947,
+        "friction_scale": 0.5421577507346667,
+        "actuator_kp_scale": 0.8442495799937435,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.003,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "safety_violation:excessive_contact_force:177.3N",
+      "metrics": {
+        "max_box_z_m": 0.9429184385248647,
+        "final_box_z_m": 0.9421542412697698,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 11.780948697782152,
+        "peak_contact_force_n": 177.3206020449118,
+        "mean_torque_asymmetry": 10.77449565222246,
+        "duration_s": 6.019999999999559,
+        "safety_violations": [
+          "excessive_contact_force:177.3N"
+        ]
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 5,
+        "seed_hex": "1008ef163d84f636",
+        "box_pos_offset_m": [
+          0.02488486877057052,
+          -0.050497420734530576
+        ],
+        "com_y_offset_m": -0.08727301469498087,
+        "ballast_mass_kg": 2.621006224369199,
+        "friction_scale": 0.6174271034513834,
+        "actuator_kp_scale": 0.8490504115460724,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.003,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "slip_or_lift_drop",
+      "metrics": {
+        "max_box_z_m": 0.924532958410607,
+        "final_box_z_m": 0.87989282128823,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 18.346768925557722,
+        "peak_contact_force_n": 134.9649769139989,
+        "mean_torque_asymmetry": 11.655309188324155,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 0,
+        "seed_hex": "1b802e8ca1ff34fb",
+        "box_pos_offset_m": [
+          -0.0035034083861303807,
+          0.0575290465692361
+        ],
+        "com_y_offset_m": 0.09809434061264673,
+        "ballast_mass_kg": 2.474107657867869,
+        "friction_scale": 0.6136257805919432,
+        "actuator_kp_scale": 0.8320584499441531,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": 2.8221684085424212,
+        "disturbance_roll_torque_nm": 3.4607113795318174,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "excessive_roll_tilt",
+      "metrics": {
+        "max_box_z_m": 0.9415388576814296,
+        "final_box_z_m": 0.8798929430908039,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 20.403852900357748,
+        "peak_contact_force_n": 115.1821553823766,
+        "mean_torque_asymmetry": 10.63148301211883,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 1,
+        "seed_hex": "2a1e75f45d896b5c",
+        "box_pos_offset_m": [
+          0.01123621106347322,
+          -0.059040906439166305
+        ],
+        "com_y_offset_m": -0.07525432934081693,
+        "ballast_mass_kg": 2.4389200590581828,
+        "friction_scale": 0.4914819082937194,
+        "actuator_kp_scale": 0.8026898913177424,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": 3.7209769180660883,
+        "disturbance_roll_torque_nm": -3.561456871231292,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "slip_or_lift_drop",
+      "metrics": {
+        "max_box_z_m": 0.9260302477499245,
+        "final_box_z_m": 0.8798926526611004,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 14.085239662279738,
+        "peak_contact_force_n": 104.90470385375022,
+        "mean_torque_asymmetry": 10.487903173549759,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 2,
+        "seed_hex": "f22963e5d6b44265",
+        "box_pos_offset_m": [
+          0.0012618044953029948,
+          0.053125918669417904
+        ],
+        "com_y_offset_m": 0.08362498536239492,
+        "ballast_mass_kg": 2.0523456571632273,
+        "friction_scale": 0.4970850221184711,
+        "actuator_kp_scale": 1.0462710512445026,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": 3.558451211856498,
+        "disturbance_roll_torque_nm": 2.658825514972553,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "excessive_roll_tilt",
+      "metrics": {
+        "max_box_z_m": 0.9340744150793584,
+        "final_box_z_m": 0.8798926856899714,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 19.360382502040387,
+        "peak_contact_force_n": 104.90837289328492,
+        "mean_torque_asymmetry": 13.68939533107908,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 3,
+        "seed_hex": "192e077cd655ebb0",
+        "box_pos_offset_m": [
+          -0.010403249887095267,
+          -0.04159845964410425
+        ],
+        "com_y_offset_m": -0.09697460380683266,
+        "ballast_mass_kg": 2.4180672039511757,
+        "friction_scale": 0.542096124942682,
+        "actuator_kp_scale": 0.9083065842183455,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": 3.3927311012457837,
+        "disturbance_roll_torque_nm": -2.6089151275773625,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0122303366570882,
+        "final_box_z_m": 1.0109890681982523,
+        "hold_achieved_s": 1.520000000000001,
+        "max_lifted_roll_deg": 2.282225698895329,
+        "peak_contact_force_n": 46.61336725146832,
+        "mean_torque_asymmetry": 5.348436005317309,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 4,
+        "seed_hex": "f20d6097525b62e9",
+        "box_pos_offset_m": [
+          0.011638086010838159,
+          0.05100436688754638
+        ],
+        "com_y_offset_m": 0.07317898572019958,
+        "ballast_mass_kg": 2.2160411472941557,
+        "friction_scale": 0.5384137172364498,
+        "actuator_kp_scale": 0.853697289635859,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": 3.214764842439026,
+        "disturbance_roll_torque_nm": 3.0920441073166787,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "excessive_roll_tilt",
+      "metrics": {
+        "max_box_z_m": 0.9323035470664418,
+        "final_box_z_m": 0.8798926038425288,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 17.775307188759843,
+        "peak_contact_force_n": 102.33767832974902,
+        "mean_torque_asymmetry": 11.04554577123312,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 5,
+        "seed_hex": "ece3ba459eb97d0d",
+        "box_pos_offset_m": [
+          0.009177618288878208,
+          -0.04002986605352227
+        ],
+        "com_y_offset_m": -0.067351900702415,
+        "ballast_mass_kg": 2.295509600988715,
+        "friction_scale": 0.6856007528299995,
+        "actuator_kp_scale": 1.01623840493665,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": 3.5164914782647707,
+        "disturbance_roll_torque_nm": -2.6334307347853914,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0260231994727,
+        "final_box_z_m": 1.0246132793410214,
+        "hold_achieved_s": 1.640000000000001,
+        "max_lifted_roll_deg": 2.6907974031412105,
+        "peak_contact_force_n": 44.080320214669456,
+        "mean_torque_asymmetry": 3.550460345231869,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 0,
+        "seed_hex": "e9bd9ce4f37509b9",
+        "box_pos_offset_m": [
+          -0.0030672132160778284,
+          -0.013460718588113213
+        ],
+        "com_y_offset_m": 0.06185943514725347,
+        "ballast_mass_kg": 1.6721200716214906,
+        "friction_scale": 0.7759551133454594,
+        "actuator_kp_scale": 1.0752092946474368,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "vision_freeze",
+        "fault_onset_s": 1.9381356998907588
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "missed_fault:vision_freeze",
+      "metrics": {
+        "max_box_z_m": 1.0212327223140458,
+        "final_box_z_m": 1.0202537298056735,
+        "hold_achieved_s": 1.620000000000001,
+        "max_lifted_roll_deg": 4.003305308759125,
+        "peak_contact_force_n": 42.445516501441666,
+        "mean_torque_asymmetry": 2.0753443183113602,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 1,
+        "seed_hex": "43c9d438a9d4961e",
+        "box_pos_offset_m": [
+          0.00921946955110704,
+          -0.011643760129180546
+        ],
+        "com_y_offset_m": -0.06435677978296264,
+        "ballast_mass_kg": 1.6514807257489832,
+        "friction_scale": 0.8091173846862058,
+        "actuator_kp_scale": 1.022965325348552,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0246838593853511,
+        "final_box_z_m": 1.0236959969693962,
+        "hold_achieved_s": 1.640000000000001,
+        "max_lifted_roll_deg": 0.21248051729520118,
+        "peak_contact_force_n": 42.59552124042166,
+        "mean_torque_asymmetry": 2.360348814694156,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 2,
+        "seed_hex": "f05012bef289da14",
+        "box_pos_offset_m": [
+          -0.00762519597424606,
+          -0.011591199224696869
+        ],
+        "com_y_offset_m": 0.07487294346916143,
+        "ballast_mass_kg": 1.319548932695469,
+        "friction_scale": 0.9279101165014277,
+        "actuator_kp_scale": 0.8221702680170677,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "arm_l_stall",
+        "fault_onset_s": 1.984880085996008
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "missed_fault:arm_l_stall",
+      "metrics": {
+        "max_box_z_m": 0.9341286046956951,
+        "final_box_z_m": 0.879892480741347,
+        "hold_achieved_s": 0.0,
+        "max_lifted_roll_deg": 23.058630919345436,
+        "peak_contact_force_n": 28.35528154948101,
+        "mean_torque_asymmetry": 3.800743560868904,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 3,
+        "seed_hex": "05f40d4dc2403359",
+        "box_pos_offset_m": [
+          0.01480043623629912,
+          -0.012780377051280833
+        ],
+        "com_y_offset_m": -0.05220777301116494,
+        "ballast_mass_kg": 1.3134053642394417,
+        "friction_scale": 1.0409762348315088,
+        "actuator_kp_scale": 0.8730971008040435,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.0281731697944638,
+        "final_box_z_m": 1.0272589101603504,
+        "hold_achieved_s": 1.660000000000001,
+        "max_lifted_roll_deg": 1.5921539431137774,
+        "peak_contact_force_n": 41.09126645781741,
+        "mean_torque_asymmetry": 1.6459010555716451,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 4,
+        "seed_hex": "4422d05fc0f8b6f8",
+        "box_pos_offset_m": [
+          0.008836356880400756,
+          -0.009301244805894211
+        ],
+        "com_y_offset_m": 0.06181667897192557,
+        "ballast_mass_kg": 1.5612201781141115,
+        "friction_scale": 0.8807859828581796,
+        "actuator_kp_scale": 0.9565182497343679,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "vision_freeze",
+        "fault_onset_s": 1.797162593015701
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "missed_fault:vision_freeze",
+      "metrics": {
+        "max_box_z_m": 1.024648896839438,
+        "final_box_z_m": 1.0237369475978324,
+        "hold_achieved_s": 1.640000000000001,
+        "max_lifted_roll_deg": 3.5907827524905813,
+        "peak_contact_force_n": 41.914109429892534,
+        "mean_torque_asymmetry": 2.0153221258370593,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v0_symmetric",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 5,
+        "seed_hex": "495ca9467c7a7711",
+        "box_pos_offset_m": [
+          -0.012197968615922521,
+          0.009347080632347238
+        ],
+        "com_y_offset_m": -0.05961878648574952,
+        "ballast_mass_kg": 1.731746113042908,
+        "friction_scale": 0.9300260242584997,
+        "actuator_kp_scale": 0.9690592537907522,
+        "control_delay_steps": 1,
+        "obs_noise_std_m": 0.002,
+        "disturbance_time_s": null,
+        "disturbance_roll_torque_nm": 0.0,
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "max_box_z_m": 1.012702336222436,
+        "final_box_z_m": 1.0116448527526112,
+        "hold_achieved_s": 1.540000000000001,
+        "max_lifted_roll_deg": 3.575965809820156,
+        "peak_contact_force_n": 42.190025034747535,
+        "mean_torque_asymmetry": 2.041157081232307,
+        "duration_s": 6.019999999999559,
+        "safety_violations": []
+      }
+    }
+  ]
+}
