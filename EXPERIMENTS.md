@@ -44,5 +44,6 @@
 >   - `v1_load_balanced`: 27/30 (T2·T3 12/12, 최대 롤 3.9°, 안전 위반 0건, Exact McNemar `p = 0.00098`)
 >   - `v2_fault_aware`: **30/30** (T4 `vision_freeze`/`arm_l_stall` 3/3 탐지, 오경보 0건, `p = 0.00012`)
 > - **솔버 민감도 발견**: 5축 OAT 스윕에서 MuJoCo 접촉 솔버(`pyramidal, impratio=1` vs `elliptic, impratio=5, noslip=3`)가 단일 요인 중 가장 먼저 리프트 실패를 유발함을 확인
+> - **검증 범위**: 현재 검증 범위는 MuJoCo 시뮬레이션(외란 건틀릿·접촉 솔버 민감도)까지이며 실물 전이 검증은 미수행 상태입니다. 실물 투입 전 시뮬레이터 단계에서 구동기 지연·마찰·솔버 갭을 먼저 제거하는 데 초점을 맞췄습니다.
 >
 > 다음 편(Lab 02)에서는 ROBOTIS **AI SAPIENS (K1 rev2)** 이족 휴머노이드의 Push-Recovery 생존 영역(Viability Map)과 DYNAMIXEL-Q 토크·열부하($\int \tau^2 dt$) 분석을 이어갑니다.

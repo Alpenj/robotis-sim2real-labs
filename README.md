@@ -66,7 +66,7 @@ uv run sim2real-lab01 --episodes-per-tier 6 --seed 42 --demo-episode 0 --output-
 
 ## 알려진 한계 (Honest Limitations)
 
-1. **시뮬레이션 전용 검증**: 현재 결과는 MuJoCo 강체 시뮬레이션 기준이며, 실물 ROBOTIS AI Worker 하드웨어 검증은 포함하지 않는다.
+1. **검증 범위 (시뮬레이션 선행 검증)**: 현재 검증 범위는 MuJoCo 강체 시뮬레이션(외란 건틀릿·접촉 솔버 민감도)까지이며 실물 ROBOTIS AI Worker 하드웨어 전이 검증은 미수행 상태다. 실물 투입 전 시뮬레이터 단계에서 구동기 지연·마찰·솔버 갭을 먼저 제거하는 데 초점을 맞췄다.
 2. **모바일 베이스 고정**: Lab 01에서는 양팔 편심 하중 제어와 접촉 물리에 집중하기 위해 `base_link` 자유 관절을 고정했다. 휠-토르소-양팔 전신 협조는 후속 확장에서 다룬다.
 3. **인식 추상화**: `detected_box_pos` 및 `detected_box_roll_rad`는 RGB-D 픽셀 추론 대신 가우시안 노이즈와 프리즈 결함을 주입한 인터페이스로 모델링했다.
 
