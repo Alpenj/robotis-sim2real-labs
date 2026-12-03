@@ -15,7 +15,7 @@ def _git(*args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
 
 
 def main() -> int:
-    _git("fetch", "origin", "--prune", "--tags")
+    _git("fetch", "origin", "--prune", "--tags", "--force")
     _git("checkout", "main")
     _git("pull", "--ff-only", "origin", "main")
 
