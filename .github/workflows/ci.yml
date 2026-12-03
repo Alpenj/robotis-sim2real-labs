@@ -1,0 +1,30 @@
+name: Sim2Real CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync dependencies
+        run: uv sync --python 3.12 --extra dev
+
+      - name: Fetch official ROBOTIS MuJoCo assets
+        run: uv run python scripts/fetch_robotis_assets.py
+
+      - name: Run Lab 01-03 test suite
+        env:
+          MUJOCO_GL: osmesa
+        run: uv run pytest -v
