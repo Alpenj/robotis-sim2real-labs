@@ -12,6 +12,7 @@ ROBOTIS 공식 오픈소스 휴머노이드 MuJoCo 모델(`AI Worker FFW-SG2`, `
 | **Lab 01** | **ROBOTIS AI Worker (`FFW-SG2`)** | 편심 무게중심(Off-Center CoM) 양팔 협조 이송 + T0–T4 Paired CRN 건틀릿 + 5축 갭 민감도 스윕 | **완료** |
 | **Lab 02** | **ROBOTIS AI SAPIENS (`K1 rev2`)** | 이족 휴머노이드 Push-Recovery 생존 영역(Viability Map) + 0–24 ms 구동기 지연 절벽 + DYNAMIXEL-Q 열부하($\int \tau^2 dt$) | **완료** |
 | **Lab 03** | **AI Worker + AI SAPIENS 통합** | 8축 Cross-Platform Physics Fidelity/SysID Tornado 민감도 + 공식 ROBOTIS K1 `policy.onnx` RL vs DCM 모델 기반 제어기 비교 | **완료** |
+| **Lab 04** | **ROBOTIS AI Worker (`FFW-SG2`)** | RGB-D 딥러닝 세그멘테이션(`TinyRGBDUNet` FP32/INT8 ONNX) + 3D 표면 피팅 6D Pose + Visual Servoing Pick-and-Place & Manipulation-Aware Vision | **완료** |
 
 ---
 
@@ -111,6 +112,42 @@ ROBOTIS 공식 오픈소스 휴머노이드 MuJoCo 모델(`AI Worker FFW-SG2`, `
 
 ---
 
+## Lab 04: ROBOTIS AI Worker (`FFW-SG2`) RGB-D Perception-to-Manipulation 폐루프 검증
+
+**"인식 추상화를 제거하고, 헤드 RGB-D 픽셀에서 직접 2D/3D 세그멘테이션·6D Pose를 추정해 회전·가림·도메인 랜덤화 조건의 양팔 Pick-and-Place를 폐루프로 수행할 수 있는가?"**
+
+### 1. RGB-D 딥러닝 세그멘테이션(`TinyRGBDUNet`), 6D Pose 표면 피팅 & ONNX 추론 최적화
+
+공식 `FFW-SG2`의 `head_link2`에 `head_rgbd` 카메라(`160×120`, `fovy=58°`, 실측 깊이 노이즈·드롭아웃 포함)를 장착하고, 사전 파지·파지 중·배치 후 3단계와 로봇 양팔 자가 가림(Self-Occlusion)까지 포함한 독립 분할 데이터셋(`Train 400 / Val 60 / Held-Out Test 80`, 시드 완전 분리)에서 경량 Depthwise-Separable 4채널 RGB-D UNet(`TinyRGBDUNet`)을 학습해 ONNX FP32(`102.0 KB`) 및 Static QDQ INT8(`56.4 KB`, -44.7%)로 변환했다([results/lab04/perception_eval.json](results/lab04/perception_eval.json)).
+
+| 파이프라인 (Held-Out Test `n=80`: 비블랙아웃 77 + 블랙아웃 3) | Segmentation mIoU (가림 구간) | 3D 위치 오차 (mm) | Yaw MAE (°) | ADD-S (mm) | 모델 크기 / 추론 지연 (CPU) |
+|---|---:|---:|---:|---:|---|
+| `color_centroid_baseline` (색상 임계값 + 원시 중심점) | 0.17% (0.00%) | 274.25 mm | 9.66° | 192.96 mm | — |
+| ONNX 마스크 + 원시 깊이 중심점 (Ablation) | 95.74% (95.14%) | **73.35 mm** (시점 편향) | — | — | — |
+| **ONNX FP32 + 6D 표면 피팅** (`tote_rgbd_seg_fp32.onnx`) | **95.74% (95.14%)** | **3.61 mm** (중앙값 3.38) | **0.17°** | **3.70 mm** | `102.0 KB` · 1T `4.55 ms` / **4T `2.65 ms (377 FPS)`** |
+| **ONNX INT8 QDQ + 6D 표면 피팅** (`tote_rgbd_seg_int8.onnx`) | **95.63% (94.97%)** | **3.59 mm** (중앙값 3.38) | **0.17°** | **3.66 mm** | **`56.4 KB` (-44.7%)** · 1T `6.91 ms` / 4T `3.97 ms (252 FPS)` |
+
+- **시점 편향(Viewpoint Centroid Bias) 20.3배 저감**: 상부 헤드 카메라에서는 토트박스의 상면과 전면만 관측돼 원시 깊이 점군 중심점이 `73.35 mm` 편향되나, 알려진 박스 기하 모델에 대한 3D 부호거리 표면 피팅(`fit_box_6d_pose_from_points`)으로 평균 오차를 **`3.61 mm`**, 회전 오차를 **`0.17°`**까지 줄였다.
+- **CPU 추론 가속 및 양자화 트레이드오프**: 단일 스레드 기준 PyTorch FP32(`10.39 ms`, `96.2 FPS`) 대비 ONNX Runtime FP32는 **`4.55 ms` (`219.9 FPS`, 2.28배 가속)**, 4스레드에서는 **`2.65 ms` (`377.1 FPS`, 3.92배 가속)**를 기록했다. Static QDQ INT8은 mIoU 손실 `-0.11%p`로 모델 크기를 `44.7%` 줄였으나, 102 KB급 소형 Depthwise Conv에서는 x86 CPU의 Q/DQ 오버헤드로 인해 FP32가 더 낮은 지연을 보였다.
+
+![Lab 04 Perception, 6D Pose and Latency](results/lab04/perception_6dpose_and_latency.png)
+
+### 2. Paired CRN T0–T4 Pick-and-Place & Manipulation-Aware Vision (30 Pairs / Controller)
+
+`±22°` 회전 토트박스를 인식해 양팔 7-DoF DLS IK로 집어 목표 배치 구역(`(0.50, 0.00)`, `yaw=0°`)에 정렬·배치하고, 배치 후 카메라 검증과 T4 결함(`camera_blackout`, `grasp_slip`) 탐지를 수행한 결과([results/lab04/comparisons.json](results/lab04/comparisons.json)):
+
+| Controller | T0 (Nominal) | T1 (Yaw ±22°) | T2 (DR+Clutter) | T3 (Occluded) | T4 (Faults) | Total | T0–T3 배치 오차 (mm / Yaw) | Exact McNemar (`vs v0`) |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| `v0_color_openloop` | 6/6 | 6/6 | 3/6 | 4/6 | 1/6 | **20/30 (66.7%)** | `45.0±50.5 mm` / `11.7°` | Baseline |
+| `v1_onnx_pose_single_shot` | 6/6 | 6/6 | 6/6 | 6/6 | 3/6 | **27/30 (90.0%)** | `17.5±12.7 mm` / `3.7°` | **`BETTER`** (`p = 0.00781`) |
+| `v2_visual_servoing_aware` | 6/6 | 6/6 | 6/6 | 6/6 | 5/6 | **29/30 (96.7%)** | **`17.3±12.6 mm` / `3.7°`** | **`BETTER`** (`p = 0.00195`, 안전 위반 0건) |
+
+![Lab 04 Pick-and-Place Gauntlet](results/lab04/gauntlet_pick_and_place.png)
+
+- Before/After 비교 영상 (`T3 ep 0` 부분 가림·비청색 토트박스, `v0` 바닥 타일 오탐·Yaw `26.9°` 실패 vs `v2` ONNX RGB-D 세그멘테이션 + 6D Pose Pick-and-Place `Yaw 0.8°` 검증 통과): [results/lab04/comparison_ffw_perception_before_after.mp4](results/lab04/comparison_ffw_perception_before_after.mp4) (스냅샷: [results/lab04/video_frame_preview.png](results/lab04/video_frame_preview.png))
+
+---
+
 ## 빠른 재현 (Quickstart)
 
 ```bash
@@ -120,25 +157,26 @@ uv sync --python 3.12 --extra dev
 # 2. 공식 ROBOTIS MuJoCo 에셋 내려받기 (third_party/)
 uv run python scripts/fetch_robotis_assets.py
 
-# 3. 전체 단위·통합 테스트 실행 (Lab 01 + Lab 02 + Lab 03, 14 passed)
+# 3. 전체 단위·통합 테스트 실행 (Lab 01 + Lab 02 + Lab 03 + Lab 04, 20 passed)
 uv run pytest -v
 
-# 4. Lab 01 전체 벤치마크 (AI Worker FFW-SG2)
+# 4. Lab 01–04 전체 벤치마크
 uv run sim2real-lab01 --episodes-per-tier 6 --seed 42 --demo-episode 0 --output-dir results/lab01
-
-# 5. Lab 02 전체 벤치마크 (AI SAPIENS K1 rev2)
 uv run sim2real-lab02 --seed 42 --output-dir results/lab02
-
-# 6. Lab 03 전체 벤치마크 (Cross-Platform SysID + K1 ONNX RL vs DCM)
 MUJOCO_GL=egl uv run sim2real-lab03 --episodes-per-case 6 --seed 42 --output-dir results/lab03
+uv run sim2real-lab04 --episodes-per-tier 6 --seed 42 --output-dir results/lab04
+
+# (선택) Lab 04 TinyRGBDUNet 재학습 및 FP32/INT8 ONNX 재변환
+uv sync --python 3.12 --extra dev --extra train
+uv run python -m lab04_perception_manipulation.model_train --output-dir results/lab04
 ```
 
 ---
 
 ## 알려진 한계 (Honest Limitations)
 
-1. **검증 범위 (시뮬레이션 선행 검증)**: 현재 검증 범위는 MuJoCo 강체 시뮬레이션(외란 건틀릿·접촉 솔버 민감도)까지이며 실물 ROBOTIS AI Worker 하드웨어 전이 검증은 미수행 상태다. 실물 투입 전 시뮬레이터 단계에서 구동기 지연·마찰·솔버 갭을 먼저 제거하는 데 초점을 맞췄다.
-2. **모바일 베이스 고정**: Lab 01에서는 양팔 편심 하중 제어와 접촉 물리에 집중하기 위해 `base_link` 자유 관절을 고정했다. 휠-토르소-양팔 전신 협조는 후속 확장에서 다룬다.
-3. **인식 추상화**: `detected_box_pos` 및 `detected_box_roll_rad`는 RGB-D 픽셀 추론 대신 가우시안 노이즈와 프리즈 결함을 주입한 인터페이스로 모델링했다.
+1. **검증 범위 (시뮬레이션 선행 검증)**: 현재 검증 범위는 MuJoCo 강체 시뮬레이션 및 합성 RGB-D 렌더링(외란 건틀릿·접촉 솔버 민감도·ONNX CPU 벤치마크)까지이며 실물 ROBOTIS AI Worker 하드웨어 전이 검증은 미수행 상태다. 실물 투입 전 시뮬레이터 단계에서 구동기 지연·마찰·솔버·자가 가림 퍼셉션 갭을 먼저 제거하는 데 초점을 맞췄다.
+2. **모바일 베이스 고정**: Lab 01과 Lab 04에서는 양팔 제어·퍼셉션 검증에 집중하기 위해 `base_link` 자유 관절을 고정했다. 휠-토르소-양팔 전신 협조는 후속 확장에서 다룬다.
+3. **Lab 04 인식 범위 및 T4 잔여 실패**: Lab 04는 알려진 단일 기하 규격(산업용 토트박스)에 대한 4채널 RGB-D 세그멘테이션 + 3D 표면 피팅을 검증했으며, 미지 형상(Category-level / Zero-shot) 물체 및 실물 RealSense 광학 아티팩트는 후속 과제다. T4 `grasp_slip` 1건(`ep 2`)은 마찰 저하 시 그리퍼 구조가 박스를 일부 지지해 완전 낙하가 일어나지 않아 미탐으로 기록됐다(`29/30`).
 
 자세한 실패 진단 과정(구동기 지연 20–40 ms에 의한 리밋 사이클 발진 진단 및 해결)과 LinkedIn 게시용 요약은 [EXPERIMENTS.md](EXPERIMENTS.md)에 기록했다.

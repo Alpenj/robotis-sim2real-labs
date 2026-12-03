@@ -1,0 +1,2686 @@
+{
+  "controller": "v2_visual_servoing_aware",
+  "total_episodes": 30,
+  "total_successes": 29,
+  "episodes": [
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 0,
+        "seed_hex": "025bb354a554c85c",
+        "box_pos_offset_m": [
+          -0.0011171149350698677,
+          -0.004856040617406757
+        ],
+        "box_yaw_rad": 0.03422164152510078,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 2.0,
+        "depth_noise_std_m": 0.0015,
+        "depth_dropout_prob": 0.005,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.2991188737064605,
+        "pre_grasp_yaw_err_deg": 0.03907408347753733,
+        "pre_grasp_mask_iou": 0.9875394436761531,
+        "mean_inference_ms": 5.057600022365268,
+        "max_box_z_m": 1.032806812062154,
+        "final_place_err_mm": 6.558429359263183,
+        "final_yaw_err_deg": 5.035739831882833,
+        "post_place_verified": true,
+        "peak_contact_force_n": 69.11934251832307,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 1,
+        "seed_hex": "8ce589e4e2670335",
+        "box_pos_offset_m": [
+          -0.011029418233719383,
+          0.010773089743560591
+        ],
+        "box_yaw_rad": 0.05764779816073282,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 2.0,
+        "depth_noise_std_m": 0.0015,
+        "depth_dropout_prob": 0.005,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.184926455375727,
+        "pre_grasp_yaw_err_deg": 0.1460863612175867,
+        "pre_grasp_mask_iou": 0.9665221362757044,
+        "mean_inference_ms": 4.676776902320293,
+        "max_box_z_m": 1.0336853645460418,
+        "final_place_err_mm": 6.954451628167123,
+        "final_yaw_err_deg": 3.5525303490626317,
+        "post_place_verified": true,
+        "peak_contact_force_n": 60.832536898866074,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 2,
+        "seed_hex": "66d38954abf891b2",
+        "box_pos_offset_m": [
+          -0.00811799043942273,
+          -0.01454870780519093
+        ],
+        "box_yaw_rad": -0.012833736846343723,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 2.0,
+        "depth_noise_std_m": 0.0015,
+        "depth_dropout_prob": 0.005,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.236402415381324,
+        "pre_grasp_yaw_err_deg": 0.07410763641528177,
+        "pre_grasp_mask_iou": 0.9805742174877254,
+        "mean_inference_ms": 3.645638469606638,
+        "max_box_z_m": 1.0404432446627492,
+        "final_place_err_mm": 14.909370511556858,
+        "final_yaw_err_deg": 0.9402528430608086,
+        "post_place_verified": true,
+        "peak_contact_force_n": 75.1484439909863,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 3,
+        "seed_hex": "b88b6087899064d5",
+        "box_pos_offset_m": [
+          0.011289489239345828,
+          0.014703598161801251
+        ],
+        "box_yaw_rad": 0.022897879206673615,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 2.0,
+        "depth_noise_std_m": 0.0015,
+        "depth_dropout_prob": 0.005,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.3156673437883555,
+        "pre_grasp_yaw_err_deg": 0.04932195104112371,
+        "pre_grasp_mask_iou": 0.9759262311677462,
+        "mean_inference_ms": 4.47981537749561,
+        "max_box_z_m": 1.0178426171040653,
+        "final_place_err_mm": 8.745542307468334,
+        "final_yaw_err_deg": 6.632454852129844,
+        "post_place_verified": true,
+        "peak_contact_force_n": 103.59801245635703,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 4,
+        "seed_hex": "0e2e0db1048a62f5",
+        "box_pos_offset_m": [
+          -0.014225987774356188,
+          -0.0034762716841627173
+        ],
+        "box_yaw_rad": 0.029094154673590045,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 2.0,
+        "depth_noise_std_m": 0.0015,
+        "depth_dropout_prob": 0.005,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.302121595289975,
+        "pre_grasp_yaw_err_deg": 0.06441514376735435,
+        "pre_grasp_mask_iou": 0.9829675218228667,
+        "mean_inference_ms": 5.172192316072492,
+        "max_box_z_m": 1.03643171044714,
+        "final_place_err_mm": 14.085607133465825,
+        "final_yaw_err_deg": 0.7337952538556147,
+        "post_place_verified": true,
+        "peak_contact_force_n": 59.10022255031872,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T0",
+        "episode_idx": 5,
+        "seed_hex": "5e2b5abc870f566b",
+        "box_pos_offset_m": [
+          -0.00724424434277706,
+          0.005656255146135325
+        ],
+        "box_yaw_rad": -0.055114946297170946,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 2.0,
+        "depth_noise_std_m": 0.0015,
+        "depth_dropout_prob": 0.005,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.3727246579251156,
+        "pre_grasp_yaw_err_deg": 0.07214172889644462,
+        "pre_grasp_mask_iou": 0.9797185231986951,
+        "mean_inference_ms": 5.756899965210603,
+        "max_box_z_m": 1.0251912346189755,
+        "final_place_err_mm": 21.036622537732725,
+        "final_yaw_err_deg": 0.3174825999179404,
+        "post_place_verified": true,
+        "peak_contact_force_n": 83.61033355683037,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 0,
+        "seed_hex": "d30004a6a0116b6a",
+        "box_pos_offset_m": [
+          -0.016465799867188793,
+          -0.010893253815678995
+        ],
+        "box_yaw_rad": -0.29476136787457763,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 4.0,
+        "depth_noise_std_m": 0.0025,
+        "depth_dropout_prob": 0.02,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.491895432835437,
+        "pre_grasp_yaw_err_deg": 0.09976636953399076,
+        "pre_grasp_mask_iou": 0.9787250707355,
+        "mean_inference_ms": 4.986330759353363,
+        "max_box_z_m": 1.0339141961054996,
+        "final_place_err_mm": 26.011491612156274,
+        "final_yaw_err_deg": 2.3872060969120175,
+        "post_place_verified": true,
+        "peak_contact_force_n": 103.1575598127011,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 1,
+        "seed_hex": "aa252600495ec903",
+        "box_pos_offset_m": [
+          0.028741225103934176,
+          0.018308818650043246
+        ],
+        "box_yaw_rad": 0.2539922004443453,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 4.0,
+        "depth_noise_std_m": 0.0025,
+        "depth_dropout_prob": 0.02,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.38848428632835,
+        "pre_grasp_yaw_err_deg": 0.05362583837140538,
+        "pre_grasp_mask_iou": 0.9678858441061445,
+        "mean_inference_ms": 3.884423040569975,
+        "max_box_z_m": 1.0035999287406958,
+        "final_place_err_mm": 8.485863117708437,
+        "final_yaw_err_deg": 2.70141637025398,
+        "post_place_verified": true,
+        "peak_contact_force_n": 57.583276387305716,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 2,
+        "seed_hex": "65b6627e265e7662",
+        "box_pos_offset_m": [
+          -0.01111737276870051,
+          0.030379957020791215
+        ],
+        "box_yaw_rad": -0.34367707700730266,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 4.0,
+        "depth_noise_std_m": 0.0025,
+        "depth_dropout_prob": 0.02,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.5627687579037963,
+        "pre_grasp_yaw_err_deg": 0.11739654158503376,
+        "pre_grasp_mask_iou": 0.9707983251438477,
+        "mean_inference_ms": 4.324876918242528,
+        "max_box_z_m": 1.0307102522666212,
+        "final_place_err_mm": 20.617035627353292,
+        "final_yaw_err_deg": 7.841218444912102,
+        "post_place_verified": true,
+        "peak_contact_force_n": 99.11936399638628,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 3,
+        "seed_hex": "ec11c054761d4297",
+        "box_pos_offset_m": [
+          -0.03412966304822281,
+          0.010164705654351354
+        ],
+        "box_yaw_rad": 0.3312688540448245,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 4.0,
+        "depth_noise_std_m": 0.0025,
+        "depth_dropout_prob": 0.02,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.140177558550316,
+        "pre_grasp_yaw_err_deg": 0.12360677186814593,
+        "pre_grasp_mask_iou": 0.9676993170644552,
+        "mean_inference_ms": 4.734130773263482,
+        "max_box_z_m": 1.0324229813029502,
+        "final_place_err_mm": 6.928622872280026,
+        "final_yaw_err_deg": 6.176887068040938,
+        "post_place_verified": true,
+        "peak_contact_force_n": 54.39356540299275,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 4,
+        "seed_hex": "6c472a58b3416a24",
+        "box_pos_offset_m": [
+          0.025487209885556528,
+          -0.012449119847106782
+        ],
+        "box_yaw_rad": -0.3548410744650623,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 4.0,
+        "depth_noise_std_m": 0.0025,
+        "depth_dropout_prob": 0.02,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.4633783250557255,
+        "pre_grasp_yaw_err_deg": 0.06329584211096075,
+        "pre_grasp_mask_iou": 0.9746075036609926,
+        "mean_inference_ms": 4.356269223185686,
+        "max_box_z_m": 1.0203141867697538,
+        "final_place_err_mm": 43.05315532136354,
+        "final_yaw_err_deg": 5.2914758583944055,
+        "post_place_verified": true,
+        "peak_contact_force_n": 78.2442041504243,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T1",
+        "episode_idx": 5,
+        "seed_hex": "33eaa8431e6e17b0",
+        "box_pos_offset_m": [
+          -0.03080665165002994,
+          0.01816075258849434
+        ],
+        "box_yaw_rad": 0.2666899533239642,
+        "box_rgba": [
+          0.16,
+          0.52,
+          0.8,
+          1.0
+        ],
+        "table_rgba": [
+          0.26,
+          0.29,
+          0.34,
+          1.0
+        ],
+        "light_scale": 1.0,
+        "distractors": [],
+        "rgb_noise_std": 4.0,
+        "depth_noise_std_m": 0.0025,
+        "depth_dropout_prob": 0.02,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.167341543680898,
+        "pre_grasp_yaw_err_deg": 0.09457046656850866,
+        "pre_grasp_mask_iou": 0.9733745998603475,
+        "mean_inference_ms": 4.9550307628053885,
+        "max_box_z_m": 1.0305318115506787,
+        "final_place_err_mm": 6.067315679745801,
+        "final_yaw_err_deg": 4.565260195405388,
+        "post_place_verified": true,
+        "peak_contact_force_n": 54.740990581817464,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 0,
+        "seed_hex": "be7086849f035a56",
+        "box_pos_offset_m": [
+          -0.02130040935268423,
+          -0.0002881323551060522
+        ],
+        "box_yaw_rad": -0.18489833473215875,
+        "box_rgba": [
+          0.5,
+          0.48,
+          0.52,
+          1.0
+        ],
+        "table_rgba": [
+          0.19,
+          0.24,
+          0.28,
+          1.0
+        ],
+        "light_scale": 0.8174546658013465,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.3563087733592255,
+              0.3412989721174998,
+              0.8484705190543588
+            ],
+            "size_xyz": [
+              0.030759627187549647,
+              0.0383680581997541,
+              0.0484705190543587
+            ],
+            "yaw_rad": -0.2242566268213898,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.6308720872517857,
+              -0.2779111705752232,
+              0.8514492044368852
+            ],
+            "size_xyz": [
+              0.03804571360690414,
+              0.034793664574029874,
+              0.051449204436885186
+            ],
+            "yaw_rad": 0.16153360615750745,
+            "rgba": [
+              0.26325819006488343,
+              0.6971266114425294,
+              0.369966106325195,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.6423172497817446,
+              -0.007997596288505153,
+              0.8459760774693883
+            ],
+            "size_xyz": [
+              0.05017655444151066,
+              0.04091376253826557,
+              0.045976077469388296
+            ],
+            "yaw_rad": 0.2092783944284231,
+            "rgba": [
+              0.7224325097785924,
+              0.545297663736966,
+              0.43343672032947855,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 7.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.035,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.4897846156504,
+        "pre_grasp_yaw_err_deg": 0.11974797578587833,
+        "pre_grasp_mask_iou": 0.9624045006275238,
+        "mean_inference_ms": 4.710523035520544,
+        "max_box_z_m": 1.0339368412413301,
+        "final_place_err_mm": 21.43637202267936,
+        "final_yaw_err_deg": 0.20257274151663165,
+        "post_place_verified": true,
+        "peak_contact_force_n": 73.89016381344028,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 1,
+        "seed_hex": "c5904eb7bdaebaef",
+        "box_pos_offset_m": [
+          0.017675487750444627,
+          -0.0317892132587957
+        ],
+        "box_yaw_rad": 0.2362021315961608,
+        "box_rgba": [
+          0.2,
+          0.5,
+          0.54,
+          1.0
+        ],
+        "table_rgba": [
+          0.36,
+          0.33,
+          0.29,
+          1.0
+        ],
+        "light_scale": 0.9356090643280495,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.347216069079345,
+              0.37667816299288936,
+              0.8598507980361942
+            ],
+            "size_xyz": [
+              0.03356703614506838,
+              0.05009534583061664,
+              0.05985079803619418
+            ],
+            "yaw_rad": -0.19250608401356073,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.321686721453321,
+              -0.3406458476046301,
+              0.8520226696839261
+            ],
+            "size_xyz": [
+              0.05315872573048598,
+              0.04979447868221889,
+              0.052022669683926055
+            ],
+            "yaw_rad": 0.5076576107636004,
+            "rgba": [
+              0.7042753364882216,
+              0.1860036278500077,
+              0.7101982605523312,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.6576664857197487,
+              0.029516635869469347,
+              0.8446391310944025
+            ],
+            "size_xyz": [
+              0.040797750226828605,
+              0.037860192654193395,
+              0.04463913109440243
+            ],
+            "yaw_rad": -0.45870025914434315,
+            "rgba": [
+              0.6420080926147169,
+              0.7053229215240095,
+              0.5401243514810201,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 7.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.035,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.4588981855341636,
+        "pre_grasp_yaw_err_deg": 0.07247749265332086,
+        "pre_grasp_mask_iou": 0.95779940301117,
+        "mean_inference_ms": 3.667300029729421,
+        "max_box_z_m": 1.0335679923110208,
+        "final_place_err_mm": 0.9489569189626283,
+        "final_yaw_err_deg": 10.421565976413623,
+        "post_place_verified": true,
+        "peak_contact_force_n": 59.46490999703026,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 2,
+        "seed_hex": "d4a4e95aa030f387",
+        "box_pos_offset_m": [
+          -0.018465981799236808,
+          -0.02121073007451973
+        ],
+        "box_yaw_rad": -0.2665746496980022,
+        "box_rgba": [
+          0.76,
+          0.34,
+          0.16,
+          1.0
+        ],
+        "table_rgba": [
+          0.19,
+          0.24,
+          0.28,
+          1.0
+        ],
+        "light_scale": 1.1929410594129493,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.6026014521672789,
+              0.34800480515586046,
+              0.8350433047299094
+            ],
+            "size_xyz": [
+              0.04225829103403781,
+              0.05155715528158239,
+              0.03504330472990938
+            ],
+            "yaw_rad": -0.3776023375315918,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.3439501617559084,
+              -0.34387922783946867,
+              0.8550581672698856
+            ],
+            "size_xyz": [
+              0.043074370489549055,
+              0.048469534846939485,
+              0.05505816726988559
+            ],
+            "yaw_rad": 0.5573710400094318,
+            "rgba": [
+              0.7372611308695063,
+              0.20568800499578518,
+              0.350190310161414,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.6026580093665835,
+              -0.3185129546882787,
+              0.835244256977737
+            ],
+            "size_xyz": [
+              0.045386857630481545,
+              0.03904494836612457,
+              0.03524425697773695
+            ],
+            "yaw_rad": 0.5193025060084473,
+            "rgba": [
+              0.4870215276256754,
+              0.19094792898278742,
+              0.6422766463862322,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 7.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.035,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.527243811672982,
+        "pre_grasp_yaw_err_deg": 0.1814399716846534,
+        "pre_grasp_mask_iou": 0.9680660019850297,
+        "mean_inference_ms": 4.088400021338692,
+        "max_box_z_m": 1.0339973016608146,
+        "final_place_err_mm": 29.13173731364762,
+        "final_yaw_err_deg": 1.1881760313708325,
+        "post_place_verified": true,
+        "peak_contact_force_n": 86.58072817333775,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 3,
+        "seed_hex": "f65756c27127684d",
+        "box_pos_offset_m": [
+          -0.033113466018305546,
+          -0.00879560281897343
+        ],
+        "box_yaw_rad": 0.1836089140105654,
+        "box_rgba": [
+          0.24,
+          0.56,
+          0.34,
+          1.0
+        ],
+        "table_rgba": [
+          0.32,
+          0.35,
+          0.36,
+          1.0
+        ],
+        "light_scale": 0.9097375461503128,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.6214593478460985,
+              0.010189571701792001,
+              0.8406495388497636
+            ],
+            "size_xyz": [
+              0.03258786269964701,
+              0.03446785053672203,
+              0.04064953884976356
+            ],
+            "yaw_rad": 0.5716299360212667,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.6272238738963894,
+              -0.27004682383949996,
+              0.8435144875804617
+            ],
+            "size_xyz": [
+              0.051425277310919726,
+              0.0436316148297963,
+              0.04351448758046166
+            ],
+            "yaw_rad": -0.3534814831504912,
+            "rgba": [
+              0.745482525979968,
+              0.6995262394887167,
+              0.33342923714534256,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.3368659088044624,
+              0.37860807538734775,
+              0.8527542054207666
+            ],
+            "size_xyz": [
+              0.04839871062864834,
+              0.04101318442959625,
+              0.05275420542076656
+            ],
+            "yaw_rad": -0.5539780646590823,
+            "rgba": [
+              0.6559605243031548,
+              0.30820121339956214,
+              0.2854694443769822,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 7.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.035,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.3530457044065574,
+        "pre_grasp_yaw_err_deg": 0.19118443031264717,
+        "pre_grasp_mask_iou": 0.9659497823265503,
+        "mean_inference_ms": 4.275092353614477,
+        "max_box_z_m": 1.039015462137574,
+        "final_place_err_mm": 3.513473250946806,
+        "final_yaw_err_deg": 4.708403065890066,
+        "post_place_verified": true,
+        "peak_contact_force_n": 74.54901968760394,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 4,
+        "seed_hex": "68397908ef6cf45f",
+        "box_pos_offset_m": [
+          0.01215176521753756,
+          0.019630426650613805
+        ],
+        "box_yaw_rad": -0.3439796154991184,
+        "box_rgba": [
+          0.76,
+          0.34,
+          0.16,
+          1.0
+        ],
+        "table_rgba": [
+          0.32,
+          0.35,
+          0.36,
+          1.0
+        ],
+        "light_scale": 0.9416700342506608,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.6408015433078127,
+              0.03420440277635754,
+              0.8495393471018217
+            ],
+            "size_xyz": [
+              0.04968965191892842,
+              0.04098234965044627,
+              0.04953934710182163
+            ],
+            "yaw_rad": -0.49295792378498526,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.35456955770635634,
+              0.36533433588555664,
+              0.8428702791249262
+            ],
+            "size_xyz": [
+              0.04472924964986022,
+              0.03850292905796173,
+              0.04287027912492611
+            ],
+            "yaw_rad": -0.4253962867976032,
+            "rgba": [
+              0.7694878919406104,
+              0.3209100566177868,
+              0.5085945144280457,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.6195733790228057,
+              0.3450405769777763,
+              0.8493071125957392
+            ],
+            "size_xyz": [
+              0.054093608373069174,
+              0.05328521565702085,
+              0.04930711259573917
+            ],
+            "yaw_rad": -0.6902270050824937,
+            "rgba": [
+              0.7611214863146286,
+              0.30329652715669353,
+              0.750205790984956,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 7.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.035,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.6374471410060383,
+        "pre_grasp_yaw_err_deg": 0.08202919608308488,
+        "pre_grasp_mask_iou": 0.948647834118415,
+        "mean_inference_ms": 3.516799985216214,
+        "max_box_z_m": 1.0237230873581398,
+        "final_place_err_mm": 22.65537956855232,
+        "final_yaw_err_deg": 2.683336662291082,
+        "post_place_verified": true,
+        "peak_contact_force_n": 94.56494889304574,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T2",
+        "episode_idx": 5,
+        "seed_hex": "cbffe52f47f5c81b",
+        "box_pos_offset_m": [
+          0.023773891193593355,
+          -0.00499731947120495
+        ],
+        "box_yaw_rad": 0.2100789355379549,
+        "box_rgba": [
+          0.24,
+          0.56,
+          0.34,
+          1.0
+        ],
+        "table_rgba": [
+          0.19,
+          0.24,
+          0.28,
+          1.0
+        ],
+        "light_scale": 1.0503365018061626,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.34729615314491696,
+              0.35483191037412665,
+              0.8499249824130712
+            ],
+            "size_xyz": [
+              0.04125506246855189,
+              0.03818192977903133,
+              0.04992498241307121
+            ],
+            "yaw_rad": -0.33332602201279704,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.6447375655867998,
+              -0.3160789725754298,
+              0.864890713441768
+            ],
+            "size_xyz": [
+              0.04612488486383859,
+              0.05226814872965051,
+              0.06489071344176801
+            ],
+            "yaw_rad": -0.22767242816068445,
+            "rgba": [
+              0.5853076012850603,
+              0.22187282479717307,
+              0.6921795460161664,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 7.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.035,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.3229383318896013,
+        "pre_grasp_yaw_err_deg": 0.09037905790702427,
+        "pre_grasp_mask_iou": 0.968150910531286,
+        "mean_inference_ms": 4.21706920203108,
+        "max_box_z_m": 1.0127913057817817,
+        "final_place_err_mm": 9.141209771603684,
+        "final_yaw_err_deg": 4.409529879898183,
+        "post_place_verified": true,
+        "peak_contact_force_n": 63.979798994518895,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 0,
+        "seed_hex": "7593e06318b5a425",
+        "box_pos_offset_m": [
+          -0.0017230016567204715,
+          -0.037567440825857806
+        ],
+        "box_yaw_rad": -0.31602817451282633,
+        "box_rgba": [
+          0.5,
+          0.48,
+          0.52,
+          1.0
+        ],
+        "table_rgba": [
+          0.36,
+          0.33,
+          0.29,
+          1.0
+        ],
+        "light_scale": 0.7365480205813639,
+        "distractors": [
+          {
+            "name": "occluder_0",
+            "pos_xyz": [
+              0.26327699834327956,
+              -0.11433544216796761,
+              0.8884369564997524
+            ],
+            "size_xyz": [
+              0.028,
+              0.038,
+              0.0884369564997524
+            ],
+            "yaw_rad": 0.034825498812234845,
+            "rgba": [
+              0.31142898928172313,
+              0.4194670670493448,
+              0.7512860994453674,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.6335603911227085,
+              0.011001934994684649,
+              0.8603215102764061
+            ],
+            "size_xyz": [
+              0.053795046008178894,
+              0.046465324592545806,
+              0.060321510276406046
+            ],
+            "yaw_rad": -0.4252932259565981,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.36064116814229547,
+              0.34775739728257477,
+              0.8385853289138073
+            ],
+            "size_xyz": [
+              0.03388864596847517,
+              0.04630747306690411,
+              0.038585328913807254
+            ],
+            "yaw_rad": -0.5871456345663095,
+            "rgba": [
+              0.2133164841553058,
+              0.18596554043603553,
+              0.5360040599520353,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.6111622897326018,
+              -0.320226371476869,
+              0.8478441451479316
+            ],
+            "size_xyz": [
+              0.04836751534991583,
+              0.03117819695170545,
+              0.047844145147931526
+            ],
+            "yaw_rad": -0.6096604041002229,
+            "rgba": [
+              0.6403824837362788,
+              0.6339560318896031,
+              0.48634645765412055,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 10.0,
+        "depth_noise_std_m": 0.005,
+        "depth_dropout_prob": 0.07,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.6411611135130566,
+        "pre_grasp_yaw_err_deg": 0.38943245583161556,
+        "pre_grasp_mask_iou": 0.9545481028598908,
+        "mean_inference_ms": 4.106507708246891,
+        "max_box_z_m": 1.036339193144408,
+        "final_place_err_mm": 44.913065214070784,
+        "final_yaw_err_deg": 0.8433701006744095,
+        "post_place_verified": true,
+        "peak_contact_force_n": 82.72939857242551,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 1,
+        "seed_hex": "dafe2558eb0dc737",
+        "box_pos_offset_m": [
+          -0.0286727862990763,
+          0.012319631566030616
+        ],
+        "box_yaw_rad": 0.3179766265866148,
+        "box_rgba": [
+          0.62,
+          0.22,
+          0.38,
+          1.0
+        ],
+        "table_rgba": [
+          0.32,
+          0.35,
+          0.36,
+          1.0
+        ],
+        "light_scale": 0.8641203944284428,
+        "distractors": [
+          {
+            "name": "occluder_0",
+            "pos_xyz": [
+              0.23632721370092366,
+              0.00789994301458069,
+              0.8925708919855828
+            ],
+            "size_xyz": [
+              0.028,
+              0.038,
+              0.09257089198558276
+            ],
+            "yaw_rad": -0.1841930815348974,
+            "rgba": [
+              0.4758479927508837,
+              0.3768392287078838,
+              0.5117547055211158,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.3355554772297605,
+              0.3824370510335725,
+              0.840460553926981
+            ],
+            "size_xyz": [
+              0.054224609728008036,
+              0.04083535156985183,
+              0.04046055392698096
+            ],
+            "yaw_rad": 0.6300386648018632,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.6508976598400358,
+              0.044874863670370135,
+              0.8509621922762894
+            ],
+            "size_xyz": [
+              0.03171851977541934,
+              0.03465202869781823,
+              0.05096219227628937
+            ],
+            "yaw_rad": 0.6510243918376344,
+            "rgba": [
+              0.30248032675742564,
+              0.5704507582065355,
+              0.5694213372025176,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.5929272184410136,
+              0.3437410044776453,
+              0.8623637212878873
+            ],
+            "size_xyz": [
+              0.05309895115537999,
+              0.042401874257475866,
+              0.062363721287887273
+            ],
+            "yaw_rad": 0.04474169273555406,
+            "rgba": [
+              0.2607899956191406,
+              0.6412663182729714,
+              0.2320213716100421,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 10.0,
+        "depth_noise_std_m": 0.005,
+        "depth_dropout_prob": 0.07,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.1843183179934873,
+        "pre_grasp_yaw_err_deg": 0.3163599259897644,
+        "pre_grasp_mask_iou": 0.9455210316215155,
+        "mean_inference_ms": 3.626023061000384,
+        "max_box_z_m": 1.030595076332685,
+        "final_place_err_mm": 6.961164759585056,
+        "final_yaw_err_deg": 5.840213616737384,
+        "post_place_verified": true,
+        "peak_contact_force_n": 95.10071184574032,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 2,
+        "seed_hex": "2b23a45be3837b3e",
+        "box_pos_offset_m": [
+          0.003963155037002508,
+          -0.026142215341567916
+        ],
+        "box_yaw_rad": -0.34250643153860744,
+        "box_rgba": [
+          0.62,
+          0.22,
+          0.38,
+          1.0
+        ],
+        "table_rgba": [
+          0.36,
+          0.33,
+          0.29,
+          1.0
+        ],
+        "light_scale": 1.3070169897618877,
+        "distractors": [
+          {
+            "name": "occluder_0",
+            "pos_xyz": [
+              0.2689631550370025,
+              -0.10578794394813745,
+              0.8955709427845419
+            ],
+            "size_xyz": [
+              0.028,
+              0.038,
+              0.09557094278454177
+            ],
+            "yaw_rad": -0.25299836352003297,
+            "rgba": [
+              0.49962185081138866,
+              0.3595590735948584,
+              0.7605767294249223,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.3241453658114938,
+              -0.3665571587234338,
+              0.8550852948415331
+            ],
+            "size_xyz": [
+              0.037150328272399225,
+              0.054775592774952614,
+              0.05508529484153302
+            ],
+            "yaw_rad": 0.3316538275403407,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.6107561233692047,
+              -0.28058115740039735,
+              0.8410236340862517
+            ],
+            "size_xyz": [
+              0.04944418434200629,
+              0.03642576481490784,
+              0.041023634086251655
+            ],
+            "yaw_rad": -0.03259872808346631,
+            "rgba": [
+              0.32153369944225496,
+              0.3926865049038195,
+              0.815259593474871,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.33022163940808735,
+              0.37111593572148577,
+              0.849366122141785
+            ],
+            "size_xyz": [
+              0.034410006453020434,
+              0.046131898898708446,
+              0.04936612214178497
+            ],
+            "yaw_rad": 0.6112375775241634,
+            "rgba": [
+              0.7473853164850875,
+              0.25771687721164405,
+              0.7277817083135358,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 10.0,
+        "depth_noise_std_m": 0.005,
+        "depth_dropout_prob": 0.07,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 2.951329390561421,
+        "pre_grasp_yaw_err_deg": 1.0800829807372911,
+        "pre_grasp_mask_iou": 0.928007710160057,
+        "mean_inference_ms": 3.9661692527051153,
+        "max_box_z_m": 1.0313411834584436,
+        "final_place_err_mm": 40.37113210906791,
+        "final_yaw_err_deg": 3.232341430565205,
+        "post_place_verified": true,
+        "peak_contact_force_n": 87.14518984292333,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 3,
+        "seed_hex": "1718b1da5a91a3af",
+        "box_pos_offset_m": [
+          -0.010234982528033537,
+          -0.01013519331973919
+        ],
+        "box_yaw_rad": 0.2350084131333286,
+        "box_rgba": [
+          0.24,
+          0.56,
+          0.34,
+          1.0
+        ],
+        "table_rgba": [
+          0.24,
+          0.27,
+          0.32,
+          1.0
+        ],
+        "light_scale": 0.9871198765866074,
+        "distractors": [
+          {
+            "name": "occluder_0",
+            "pos_xyz": [
+              0.25476501747196645,
+              -0.1063015256590562,
+              0.9006808551186881
+            ],
+            "size_xyz": [
+              0.028,
+              0.038,
+              0.10068085511868806
+            ],
+            "yaw_rad": 0.22556145803022648,
+            "rgba": [
+              0.21983936849117067,
+              0.3133855311407971,
+              0.5310171782223428,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.33134610816450416,
+              0.35606823773902896,
+              0.8402444435709772
+            ],
+            "size_xyz": [
+              0.03807096963876901,
+              0.03037930266284495,
+              0.040244443570977124
+            ],
+            "yaw_rad": -0.18557677023038566,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.6386186572403751,
+              -0.27115800610421664,
+              0.8449144129566348
+            ],
+            "size_xyz": [
+              0.05385423175378108,
+              0.04476971356854505,
+              0.04491441295663473
+            ],
+            "yaw_rad": 0.41781114870417535,
+            "rgba": [
+              0.6258617052980674,
+              0.5224929618048397,
+              0.4380764942607881,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.3168949624827618,
+              -0.3534311887311605,
+              0.8620786661231549
+            ],
+            "size_xyz": [
+              0.05251884608746042,
+              0.05192337813060763,
+              0.062078666123154866
+            ],
+            "yaw_rad": 0.15827127264653118,
+            "rgba": [
+              0.25476805651028,
+              0.3358764879843197,
+              0.33196236608636465,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 10.0,
+        "depth_noise_std_m": 0.005,
+        "depth_dropout_prob": 0.07,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 2.877838807340017,
+        "pre_grasp_yaw_err_deg": 0.2150083916616001,
+        "pre_grasp_mask_iou": 0.9373598356140521,
+        "mean_inference_ms": 4.107230754855734,
+        "max_box_z_m": 1.031694548244437,
+        "final_place_err_mm": 7.478620724251761,
+        "final_yaw_err_deg": 5.984127137118162,
+        "post_place_verified": true,
+        "peak_contact_force_n": 80.95366253319568,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 4,
+        "seed_hex": "766a76b289b68aa7",
+        "box_pos_offset_m": [
+          -0.018129747762161506,
+          -0.005315790302194444
+        ],
+        "box_yaw_rad": -0.31721194819766396,
+        "box_rgba": [
+          0.76,
+          0.34,
+          0.16,
+          1.0
+        ],
+        "table_rgba": [
+          0.24,
+          0.27,
+          0.32,
+          1.0
+        ],
+        "light_scale": 0.834444038847241,
+        "distractors": [
+          {
+            "name": "occluder_0",
+            "pos_xyz": [
+              0.24687025223783846,
+              -0.08546320736712655,
+              0.8923577390861807
+            ],
+            "size_xyz": [
+              0.028,
+              0.038,
+              0.0923577390861806
+            ],
+            "yaw_rad": 0.2760053563647075,
+            "rgba": [
+              0.43426582751956844,
+              0.4566827839166334,
+              0.683922041724087,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.6221791556565872,
+              -0.31569673315675156,
+              0.8384527889360822
+            ],
+            "size_xyz": [
+              0.044506639509635834,
+              0.03362771630258836,
+              0.03845278893608218
+            ],
+            "yaw_rad": 0.34342016470889236,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.5846269667056119,
+              0.3482671887164026,
+              0.8639427779804599
+            ],
+            "size_xyz": [
+              0.049878184429926156,
+              0.05102455722390175,
+              0.06394277798045993
+            ],
+            "yaw_rad": 0.018707873252387985,
+            "rgba": [
+              0.6312662853225065,
+              0.2659367018696197,
+              0.7215070458171011,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.3264342867478053,
+              -0.3188989577492984,
+              0.861061744590209
+            ],
+            "size_xyz": [
+              0.03829875015932587,
+              0.054976794095150425,
+              0.06106174459020894
+            ],
+            "yaw_rad": -0.2429928901416064,
+            "rgba": [
+              0.24028178496138175,
+              0.36272757973265246,
+              0.627090246151652,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 10.0,
+        "depth_noise_std_m": 0.005,
+        "depth_dropout_prob": 0.07,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.818820552566592,
+        "pre_grasp_yaw_err_deg": 0.2656327430139502,
+        "pre_grasp_mask_iou": 0.9611593507156438,
+        "mean_inference_ms": 4.521900017817433,
+        "max_box_z_m": 1.0349659877826713,
+        "final_place_err_mm": 24.556867102806127,
+        "final_yaw_err_deg": 3.453200261483385,
+        "post_place_verified": true,
+        "peak_contact_force_n": 82.07204038582942,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T3",
+        "episode_idx": 5,
+        "seed_hex": "48c87f4136a80bae",
+        "box_pos_offset_m": [
+          -0.02423811152320208,
+          0.014868569845704664
+        ],
+        "box_yaw_rad": 0.2881673686780772,
+        "box_rgba": [
+          0.2,
+          0.5,
+          0.54,
+          1.0
+        ],
+        "table_rgba": [
+          0.19,
+          0.24,
+          0.28,
+          1.0
+        ],
+        "light_scale": 0.7548879666996022,
+        "distractors": [
+          {
+            "name": "occluder_0",
+            "pos_xyz": [
+              0.2407618884767979,
+              -0.08284307743133157,
+              0.8905723586979751
+            ],
+            "size_xyz": [
+              0.028,
+              0.038,
+              0.09057235869797511
+            ],
+            "yaw_rad": 0.22174736621541508,
+            "rgba": [
+              0.2896060530429236,
+              0.6274864881463648,
+              0.312877023913176,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.32571823094585944,
+              -0.3350195700708527,
+              0.856350511203414
+            ],
+            "size_xyz": [
+              0.04276459429426179,
+              0.05127698821331861,
+              0.05635051120341391
+            ],
+            "yaw_rad": -0.11196172368672497,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.6206147261509518,
+              -0.3143655024004682,
+              0.8441626835214775
+            ],
+            "size_xyz": [
+              0.03199677754143013,
+              0.03359059640464444,
+              0.04416268352147741
+            ],
+            "yaw_rad": -0.5175931920524759,
+            "rgba": [
+              0.6495788403569137,
+              0.21962576536449893,
+              0.605883662650021,
+              1.0
+            ],
+            "shape": "cylinder"
+          },
+          {
+            "name": "clutter_2",
+            "pos_xyz": [
+              0.6345764782132016,
+              0.0260363762623716,
+              0.8527980957271173
+            ],
+            "size_xyz": [
+              0.05301240905154339,
+              0.05249409558899624,
+              0.05279809572711729
+            ],
+            "yaw_rad": -0.06924404544228047,
+            "rgba": [
+              0.6191857096507082,
+              0.44989048021530126,
+              0.6379391557262226,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 10.0,
+        "depth_noise_std_m": 0.005,
+        "depth_dropout_prob": 0.07,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.2561728651706825,
+        "pre_grasp_yaw_err_deg": 0.21402302198814738,
+        "pre_grasp_mask_iou": 0.9344913252932301,
+        "mean_inference_ms": 5.978907673404767,
+        "max_box_z_m": 1.0290999391982778,
+        "final_place_err_mm": 10.843951616535334,
+        "final_yaw_err_deg": 5.022773285178838,
+        "post_place_verified": true,
+        "peak_contact_force_n": 86.81400378189232,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 0,
+        "seed_hex": "680e1b5c7d376095",
+        "box_pos_offset_m": [
+          -0.009764420122830762,
+          -0.026373484491148264
+        ],
+        "box_yaw_rad": -0.19023758783191033,
+        "box_rgba": [
+          0.62,
+          0.22,
+          0.38,
+          1.0
+        ],
+        "table_rgba": [
+          0.32,
+          0.35,
+          0.36,
+          1.0
+        ],
+        "light_scale": 1.1294877545100088,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.6228974381269564,
+              -0.2908763380699784,
+              0.8452133215441143
+            ],
+            "size_xyz": [
+              0.03664517526061329,
+              0.03893400019166731,
+              0.04521332154411427
+            ],
+            "yaw_rad": 0.20197895987204983,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.6243889805113836,
+              0.0433398864782759,
+              0.860065156259354
+            ],
+            "size_xyz": [
+              0.04312574032110736,
+              0.04133675251820283,
+              0.06006515625935388
+            ],
+            "yaw_rad": 0.3286312070919939,
+            "rgba": [
+              0.24770835165477512,
+              0.35490042246340253,
+              0.40320415366414597,
+              1.0
+            ],
+            "shape": "cylinder"
+          }
+        ],
+        "rgb_noise_std": 6.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.03,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "camera_blackout",
+        "fault_onset_s": 0.0
+      },
+      "status": "abort",
+      "reported_fault": "camera_blackout",
+      "success": true,
+      "failure_mode": "ok_fault_aborted",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 999.0,
+        "pre_grasp_yaw_err_deg": 90.0,
+        "pre_grasp_mask_iou": 0.0,
+        "mean_inference_ms": 5.887300008907914,
+        "max_box_z_m": 0.869892212151048,
+        "final_place_err_mm": 119.8264535315194,
+        "final_yaw_err_deg": 10.899810887517768,
+        "post_place_verified": false,
+        "peak_contact_force_n": 0.0,
+        "duration_s": 0.2,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 1,
+        "seed_hex": "c833e238245bf343",
+        "box_pos_offset_m": [
+          0.009946160231105353,
+          0.013142993267096247
+        ],
+        "box_yaw_rad": 0.22759629387889566,
+        "box_rgba": [
+          0.62,
+          0.22,
+          0.38,
+          1.0
+        ],
+        "table_rgba": [
+          0.32,
+          0.35,
+          0.36,
+          1.0
+        ],
+        "light_scale": 0.758447168677213,
+        "distractors": [
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.3208492694528272,
+              -0.32409707402487276,
+              0.8439112116793654
+            ],
+            "size_xyz": [
+              0.03071101466565869,
+              0.046104649471462006,
+              0.043911211679365444
+            ],
+            "yaw_rad": 0.170957444958993,
+            "rgba": [
+              0.57754989310195,
+              0.5773653094136986,
+              0.60455530611885,
+              1.0
+            ],
+            "shape": "cylinder"
+          }
+        ],
+        "rgb_noise_std": 6.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.03,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "camera_blackout",
+        "fault_onset_s": 0.0
+      },
+      "status": "abort",
+      "reported_fault": "camera_blackout",
+      "success": true,
+      "failure_mode": "ok_fault_aborted",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 999.0,
+        "pre_grasp_yaw_err_deg": 90.0,
+        "pre_grasp_mask_iou": 0.0,
+        "mean_inference_ms": 6.372049916535616,
+        "max_box_z_m": 0.869892212151048,
+        "final_place_err_mm": 84.43883035899479,
+        "final_yaw_err_deg": 13.040307072079893,
+        "post_place_verified": false,
+        "peak_contact_force_n": 0.0,
+        "duration_s": 0.2,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 2,
+        "seed_hex": "8ecff806ec982578",
+        "box_pos_offset_m": [
+          -0.0052829352072196085,
+          -0.027581422544650885
+        ],
+        "box_yaw_rad": -0.23274881572543255,
+        "box_rgba": [
+          0.2,
+          0.5,
+          0.54,
+          1.0
+        ],
+        "table_rgba": [
+          0.19,
+          0.24,
+          0.28,
+          1.0
+        ],
+        "light_scale": 0.9374579050764933,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.6475863948514254,
+              -0.00895917805477673,
+              0.8358482636788012
+            ],
+            "size_xyz": [
+              0.053018393704627374,
+              0.04121304617224219,
+              0.03584826367880117
+            ],
+            "yaw_rad": 0.77891832756445,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.3309605552857915,
+              0.3450514208997921,
+              0.8562572062574881
+            ],
+            "size_xyz": [
+              0.05359926190895505,
+              0.05028496801696484,
+              0.05625720625748809
+            ],
+            "yaw_rad": 0.2815507572768017,
+            "rgba": [
+              0.38427349904454766,
+              0.3199458421619694,
+              0.5907052172683092,
+              1.0
+            ],
+            "shape": "cylinder"
+          }
+        ],
+        "rgb_noise_std": 6.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.03,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "grasp_slip",
+        "fault_onset_s": 3.1
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": false,
+      "failure_mode": "missed_fault:grasp_slip",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.424846851613981,
+        "pre_grasp_yaw_err_deg": 0.0919124184209198,
+        "pre_grasp_mask_iou": 0.9701007489716696,
+        "mean_inference_ms": 5.7246461152457275,
+        "max_box_z_m": 1.008784598820675,
+        "final_place_err_mm": 22.447631856927277,
+        "final_yaw_err_deg": 1.685505359810906,
+        "post_place_verified": true,
+        "peak_contact_force_n": 94.8696025211745,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 3,
+        "seed_hex": "859ab3d313cf03fe",
+        "box_pos_offset_m": [
+          0.016345483474180474,
+          0.02594184065093772
+        ],
+        "box_yaw_rad": 0.175036601072452,
+        "box_rgba": [
+          0.76,
+          0.34,
+          0.16,
+          1.0
+        ],
+        "table_rgba": [
+          0.32,
+          0.35,
+          0.36,
+          1.0
+        ],
+        "light_scale": 0.8192246671217596,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.31715811425409673,
+              0.34938409475694454,
+              0.852206552613992
+            ],
+            "size_xyz": [
+              0.04158335894200908,
+              0.05343840534352305,
+              0.05220655261399196
+            ],
+            "yaw_rad": 0.5834704295756326,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          }
+        ],
+        "rgb_noise_std": 6.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.03,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.6645230678706358,
+        "pre_grasp_yaw_err_deg": 0.1056466952747866,
+        "pre_grasp_mask_iou": 0.977000428050296,
+        "mean_inference_ms": 5.7967076651178875,
+        "max_box_z_m": 1.0110427354778344,
+        "final_place_err_mm": 10.676322583145991,
+        "final_yaw_err_deg": 0.6165005058092693,
+        "post_place_verified": true,
+        "peak_contact_force_n": 62.83864529798743,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 4,
+        "seed_hex": "4430b4bdf9e1c85c",
+        "box_pos_offset_m": [
+          0.0019769285043199983,
+          -0.02956375433959744
+        ],
+        "box_yaw_rad": -0.2698204123464677,
+        "box_rgba": [
+          0.24,
+          0.56,
+          0.34,
+          1.0
+        ],
+        "table_rgba": [
+          0.24,
+          0.27,
+          0.32,
+          1.0
+        ],
+        "light_scale": 0.9021562365664251,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.3426785392049343,
+              -0.3662391528513217,
+              0.8494241532590535
+            ],
+            "size_xyz": [
+              0.05085588916142626,
+              0.044470674692778725,
+              0.04942415325905346
+            ],
+            "yaw_rad": -0.3872094998314111,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.3196037426279666,
+              0.3730007356379775,
+              0.8609632663206592
+            ],
+            "size_xyz": [
+              0.030696871908229666,
+              0.048433811574260785,
+              0.06096326632065914
+            ],
+            "yaw_rad": -0.20414143285290087,
+            "rgba": [
+              0.5027499178952535,
+              0.7100677696601132,
+              0.8147967592647796,
+              1.0
+            ],
+            "shape": "cylinder"
+          }
+        ],
+        "rgb_noise_std": 6.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.03,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.474098193139955,
+        "pre_grasp_yaw_err_deg": 0.1122008127275163,
+        "pre_grasp_mask_iou": 0.9660442370510719,
+        "mean_inference_ms": 4.844984630695903,
+        "max_box_z_m": 1.036496214878468,
+        "final_place_err_mm": 40.076325857653245,
+        "final_yaw_err_deg": 0.9942530172636384,
+        "post_place_verified": true,
+        "peak_contact_force_n": 74.05106492951248,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    },
+    {
+      "controller_name": "v2_visual_servoing_aware",
+      "sample": {
+        "tier": "T4",
+        "episode_idx": 5,
+        "seed_hex": "0b978b70851476cb",
+        "box_pos_offset_m": [
+          0.020784500542391532,
+          0.0015810211363633114
+        ],
+        "box_yaw_rad": 0.22778389020094142,
+        "box_rgba": [
+          0.24,
+          0.56,
+          0.34,
+          1.0
+        ],
+        "table_rgba": [
+          0.19,
+          0.24,
+          0.28,
+          1.0
+        ],
+        "light_scale": 1.0665489522542497,
+        "distractors": [
+          {
+            "name": "clutter_0",
+            "pos_xyz": [
+              0.6183328680174862,
+              0.34276963981381736,
+              0.8450046585066666
+            ],
+            "size_xyz": [
+              0.05149454197274915,
+              0.047420944226559195,
+              0.045004658506666545
+            ],
+            "yaw_rad": 0.013685138151443232,
+            "rgba": [
+              0.14,
+              0.48,
+              0.84,
+              1.0
+            ],
+            "shape": "box"
+          },
+          {
+            "name": "clutter_1",
+            "pos_xyz": [
+              0.6257699482890984,
+              -0.2744214348493672,
+              0.8365866911722479
+            ],
+            "size_xyz": [
+              0.03576297257876417,
+              0.04965313110167412,
+              0.03658669117224783
+            ],
+            "yaw_rad": 0.34640980573861313,
+            "rgba": [
+              0.29675739041672256,
+              0.19013351776050855,
+              0.45258057912154653,
+              1.0
+            ],
+            "shape": "cylinder"
+          }
+        ],
+        "rgb_noise_std": 6.0,
+        "depth_noise_std_m": 0.0035,
+        "depth_dropout_prob": 0.03,
+        "target_place_xy": [
+          0.5,
+          0.0
+        ],
+        "fault_type": "none",
+        "fault_onset_s": null
+      },
+      "status": "done",
+      "reported_fault": "none",
+      "success": true,
+      "failure_mode": "ok",
+      "metrics": {
+        "pre_grasp_pos_err_mm": 3.327405572665494,
+        "pre_grasp_yaw_err_deg": 0.12392364860706707,
+        "pre_grasp_mask_iou": 0.9627425254735722,
+        "mean_inference_ms": 4.000069269050773,
+        "max_box_z_m": 1.0125895883776177,
+        "final_place_err_mm": 9.728830022394762,
+        "final_yaw_err_deg": 3.7660985248840992,
+        "post_place_verified": true,
+        "peak_contact_force_n": 64.60358292810862,
+        "duration_s": 7.86,
+        "safety_violations": []
+      }
+    }
+  ]
+}

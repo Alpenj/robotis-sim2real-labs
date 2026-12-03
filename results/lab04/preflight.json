@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "head_rgbd_and_tote_present",
+      "passed": true
+    },
+    {
+      "name": "resting_stability_finite",
+      "passed": true
+    },
+    {
+      "name": "head_rgbd_tote_visible",
+      "passed": true,
+      "tote_pixels": 746,
+      "valid_depth_ratio": 1.0
+    },
+    {
+      "name": "negative_goal_control",
+      "passed": true,
+      "start_place_err_m": 0.0985
+    }
+  ]
+}

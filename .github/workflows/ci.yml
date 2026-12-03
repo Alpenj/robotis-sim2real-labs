@@ -28,7 +28,7 @@ jobs:
       - name: Fetch official ROBOTIS MuJoCo assets
         run: uv run python scripts/fetch_robotis_assets.py
 
-      - name: Run Lab 01-03 test suite
+      - name: Run Lab 01-04 test suite
         env:
           MUJOCO_GL: osmesa
         run: uv run pytest -v

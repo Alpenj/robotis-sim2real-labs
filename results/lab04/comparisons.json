@@ -1,0 +1,38 @@
+{
+  "v1_vs_v0": {
+    "baseline_name": "v0_color_openloop",
+    "candidate_name": "v1_onnx_pose_single_shot",
+    "total_pairs": 30,
+    "baseline_successes": 20,
+    "candidate_successes": 27,
+    "n01_candidate_only": 7,
+    "n10_baseline_only": 0,
+    "p_value": 0.0078125,
+    "verdict": "BETTER",
+    "safety_regression": false
+  },
+  "v2_vs_v0": {
+    "baseline_name": "v0_color_openloop",
+    "candidate_name": "v2_visual_servoing_aware",
+    "total_pairs": 30,
+    "baseline_successes": 20,
+    "candidate_successes": 29,
+    "n01_candidate_only": 9,
+    "n10_baseline_only": 0,
+    "p_value": 0.001953125,
+    "verdict": "BETTER",
+    "safety_regression": false
+  },
+  "v2_vs_v1": {
+    "baseline_name": "v1_onnx_pose_single_shot",
+    "candidate_name": "v2_visual_servoing_aware",
+    "total_pairs": 30,
+    "baseline_successes": 27,
+    "candidate_successes": 29,
+    "n01_candidate_only": 2,
+    "n10_baseline_only": 0,
+    "p_value": 0.25,
+    "verdict": "INDISTINGUISHABLE",
+    "safety_regression": false
+  }
+}
