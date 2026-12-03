@@ -5,6 +5,10 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    # Every Wednesday at 10:00 AM KST (01:00 UTC)
+    - cron: "0 1 * * 3"
+  workflow_dispatch:
 
 jobs:
   pytest:
