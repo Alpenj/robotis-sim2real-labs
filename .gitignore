@@ -1,4 +1,5 @@
 .venv/
+.venv-train/
 third_party/
 __pycache__/
 *.pyc
