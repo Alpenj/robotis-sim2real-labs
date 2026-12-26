@@ -168,8 +168,22 @@ def run_bimanual_episode(
     frame_size: tuple[int, int] = (480, 360),
 ) -> tuple[BimanualEpisodeResult, tuple[BimanualStep, ...], list[np.ndarray]]:
     """Execute one deterministic ROBOTIS AI Worker episode."""
-    model = build_ai_worker_model(sample=sample, solver=solver)
     ik_model = build_ai_worker_model(sample=None, solver=solver)
+    return _run_episode(controller, sample, ik_model, limits, solver, record_frames, camera_name, frame_size)
+
+
+def _run_episode(
+    controller: BimanualController,
+    sample: BimanualPerturbation,
+    ik_model: mujoco.MjModel,
+    limits: SafetyLimits,
+    solver: SolverConfig,
+    record_frames: bool = False,
+    camera_name: str = "lab_overview",
+    frame_size: tuple[int, int] = (480, 360),
+) -> tuple[BimanualEpisodeResult, tuple[BimanualStep, ...], list[np.ndarray]]:
+    """Run one episode on a fresh dynamic model with a caller-provided nominal IK model."""
+    model = build_ai_worker_model(sample=sample, solver=solver)
     data = mujoco.MjData(model)
     idx = _init_robot_pose(model, data)
     controller.reset(ik_model)
@@ -338,10 +352,17 @@ def run_bimanual_suite(
 ) -> list[BimanualEpisodeResult]:
     """Run paired CRN suite across T0-T4."""
     results: list[BimanualEpisodeResult] = []
+    solver = SolverConfig()
+    # The built-in controllers only read the nominal IK model and keep their own MjData,
+    # so one compile serves every episode of this call.
+    ik_model: mujoco.MjModel | None = None
     for tier in PerturbationTier:
         for ep_idx in range(episodes_per_tier):
             sample = sample_bimanual_perturbation(tier, ep_idx, master_seed=master_seed)
-            res, _, _ = run_bimanual_episode(make_bimanual_controller(controller_name), sample, limits=limits)
+            controller = make_bimanual_controller(controller_name)
+            if ik_model is None:
+                ik_model = build_ai_worker_model(sample=None, solver=solver)
+            res, _, _ = _run_episode(controller, sample, ik_model, limits, solver)
             results.append(res)
     return results
 
